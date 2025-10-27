@@ -67,8 +67,8 @@ The first milestone for the [inception phase](https://github.com/Javi-LC/ISOII-2
 
 ### 4. Decided the next week work
 
-We decided to work on the Representation of Use Cases in Visual Paradigm ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/3)) and do it in an incremental way to respect the UPD properties, for that we select the ones with more priority and assign them to the working pairs
+We decided to work on the Representation of Use Cases in Visual Paradigm ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/3)) and do it in an incremental way to respect the UPD properties, for that we select the ones with more priority and assign them 1 to each one of us
 
 ## Workload
 
-* [ ] The working pairs complete the representation of use cases assigned
+* [ ] Complete the representation of use cases assigned
