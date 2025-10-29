@@ -82,3 +82,7 @@ The priority is in the format 1(high), 2(medium), 3(low)
 | 27 | UC. 27 | 3 | 3 | 6 | 6 | 10 | 14 |
 | 28 | UC. 28 | 2 | 2 | 3 | 4 | 10 | 15 |
 | 29 | UC. 29 | 3 | 1 | 5 | 5 | 8 | 15 |
+
+# Visual Paradigm
+
+![Use Case Diagram1](https://github.com/user-attachments/assets/5ef49259-8095-4bbc-901d-4866a3fd97be)
