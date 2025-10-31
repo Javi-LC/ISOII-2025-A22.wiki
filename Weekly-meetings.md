@@ -67,8 +67,28 @@ The first milestone for the [inception phase](https://github.com/Javi-LC/ISOII-2
 
 ### 4. Decided the next week work
 
-We decided to work on the Representation of Use Cases in Visual Paradigm ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/3)) and do it in an incremental way to respect the UDP properties, for that we select the ones with more priority and assign them 1 to each one of us
+We decided to work on the Representation of Use Cases in Visual Paradigm and do it in an incremental way to respect the UDP properties, for that we select the ones with more priority and assign them 1 to each one of us fot thr fist version of the project
 
-## Workload
+# Third Project Meeting
 
-* [ ] Complete the representation of use cases assigned
+[WeeklyMeeting-10-31-25.csv](https://github.com/user-attachments/files/23265715/Weekly.meeting.-.Informe.de.asistencia.10-31-25.csv)
+
+**Date:** 31/10/2025
+
+This page documents the decisions made and tasks assigned during the team's second meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Marcos Galán Rodríguez
+
+## Key Points Discussed
+
+### 1. Modify VP representation of Iteration 0
+Closed the [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/3) related an with it the Inception milestone and the Iteration 0
+
+### 2. First version
+Discused the use cases of the first version and the relase date of it (14th of november)
