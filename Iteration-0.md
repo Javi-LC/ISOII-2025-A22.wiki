@@ -85,4 +85,10 @@ The priority is in the format 1(high), 2(medium), 3(low)
 
 # Visual Paradigm
 
-![Use Case Diagram1](https://github.com/user-attachments/assets/5ef49259-8095-4bbc-901d-4866a3fd97be)
+## Client Diagram
+
+![Use Case Diagram1](https://github.com/user-attachments/assets/215d1f29-ea4b-431c-927e-27c12eb0c23d)
+
+## Server Diagram
+
+![Use Case Diagram2](https://github.com/user-attachments/assets/03497b41-8e88-4205-9bf2-f78d2c6e62ef)
