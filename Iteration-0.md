@@ -51,6 +51,7 @@ During this "foundation" iteration, our team focused on defining the project's s
 
 - The priority is in the format 1(high), 2(medium), 3(low)
 - For every FR only one UC is elaborated.
+
 | Req# | UC | PRIORITY | R | Analysis | Design | Implementation | Testing |
 |---|---|---|---|---|---|---|---|
 | 1 | UC.1 | 3 | 2 | 5 | 11 | 26 | 77 |
