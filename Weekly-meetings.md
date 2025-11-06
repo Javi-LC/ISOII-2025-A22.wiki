@@ -92,3 +92,44 @@ Closed the [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/3) related a
 
 ### 2. First version
 Discused the use cases of the first version and the relase date of it (14th of november)
+
+# Fourth Project Meeting
+
+[WeeklyMeeting-11-05-25.csv](https://github.com/user-attachments/files/23397412/Weekly.meeting.-.Informe.de.asistencia.11-05-25.csv)
+
+**Date:** 5/11/2025
+
+This page documents the decisions made and tasks assigned during the team's fourth meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Sardor Kurbonmurodov
+* Gonzalo López Rodríguez
+* Marcos Galán Rodríguez
+
+## Key points discussed
+
+### Restructuration of the project
+After the class of today we decided to reestructure the project to have less UCs, this decision is represented in a [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/11). In this meeting we work all of us in the table.
+
+### Assing of new tasks
+After the restructuration of the UCs we can't continue working on the components that we assing in the last meeting, so we assing new ones based in the priority like the last time
+
+| Team Member              | Assigned Requirements |
+| ------------------------ | --------------------- |
+| Javier López Cabrera     | UC 1                  |
+| Aitor Rufián Muñoz       | UC 2                  |
+| Jesús Alises Rico        | UC 9                  |
+| Rubén Calzado Chacón     | UC 10                 |
+| Sardor Kurbonmurodov     | UC 11                 |
+| Gonzalo López Rodríguez  | UC 13                 |
+| Marcos Galán Rodríguez   | UC 7                  |
+
+### New version of the Iteration 0
+With the new tables and the a new version of the [VP general diagrams](https://github.com/Javi-LC/ISOII-2025-A22/issues/13) also in this new version we integrate a [agenda](https://github.com/Javi-LC/ISOII-2025-A22/issues/14) all this new issues are unified into [one](https://github.com/Javi-LC/ISOII-2025-A22/issues/12) for better traceability of the project
+
+**The next meeting will be hold the 12th of november at 17:00**
