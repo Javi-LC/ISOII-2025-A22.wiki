@@ -54,9 +54,12 @@ During this "foundation" iteration, our team focused on defining the project's s
 For this application, we have decided to use a client-server architecture, where the client provides the interface for the different user roles (students, library staff, etc.), while the server manages the business logic and data access.
 
 The MVC (Model–View–Controller) pattern is used to maintain a clear and modular structure:
-*Model: data and business rules.
-*View: interface presented to the user.
-*Controller: coordinates requests between view and model.
+
+* Model: data and business rules.
+
+* View: interface presented to the user.
+
+* Controller: coordinates requests between view and model.
 
 This architecture facilitates scalability, maintenance, and integration with other university systems.
 
@@ -122,29 +125,33 @@ This architecture facilitates scalability, maintenance, and integration with oth
 # Agenda for the project
 The project will be divided in the 4 phases seen in UDP:
 
-The first part, Inception, named as it0,  is done in this Wiki Page.
-After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 7 iterations, one per each uc with prio 1 (it1 - it7)
-Then, in Construction phase, all the rest of functional requirements can be found. This will be the longest phase including 9 iterations (it8 - it16).
-Finally, in the Transition part, final version and deployment can be found (it 17).
+1.- The first part, Inception, named as it0,  is done in this Wiki Page.
 
+2.- After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 7 iterations, one per each uc with prio 1 (it1 - it7)
 
-Budget info per use case: [Project cost.pdf](https://github.com/user-attachments/files/23400225/Project.cost.pdf)
+3.- Then, in Construction phase, all the rest of functional requirements can be found. This will be the longest phase including 9 iterations (it8 - it16).
 
-Summary:
+4.- Finally, in the Transition part, final version and deployment can be found (it 17).
+
+* Agenda agreed: [Agenda.xlsx](https://github.com/user-attachments/files/23401561/Agenda.xlsx)
+
+<img width="1299" height="258" alt="image" src="https://github.com/user-attachments/assets/4e7f9a9e-d530-44cf-ab50-4bbd4c7df56c" />
+
+* Budget info per phase:
+
 | Phase           | Total Hours | Price per Hour | Total Price  |
 |-----------------|--------------:|----------------:|--------------:|
-| Requirements    | 188          | 70,00 €         | 13.160,00 €    |
+| Requirements    | 94          | 70,00 €         | 6.850,00 €    |
 | Analysis        | 168          | 50,00 €         | 8.400,00 €    |
-| Design          | 232          | 35,00 €         | 8.120,00 €   |
-| Implementation  | 274          | 25,00 €         | 6.850,00 €   |
-| Testing         | 218          | 7,00 €         | 1.525,00 €    |
+| Design          | 234          | 35,00 €         | 8.190,00 €   |
+| Implementation  | 272          | 25,00 €         | 6.800,00 €   |
+| Testing         | 222          | 10,00 €         | 2.200,00 €    |
 | Inception       | —            | —               | 1.000,00 €    |
 | Transition      | —            | —               | 2.000,00 €    |
-| **TOTAL BUDGET**|              |                 | **41055,00 €** |
+| **TOTAL BUDGET**|              |                 | **35.190,00 €** |
 
+-We have supposed that it0 has a time cost of 20h and it 17 a cost o 30h-
 
-<img width="1297" height="259" alt="image" src="https://github.com/user-attachments/assets/a22c63ce-dc96-4f9e-bb33-76067b234e72" />
-
-To sum up our project has:
-* Total hours: 990 h
-* Total cost: 41055€
+Therefore, to sum up our project has:
+* Total hours: 1040 h
+* Total cost: 35190€
