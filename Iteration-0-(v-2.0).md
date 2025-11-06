@@ -127,6 +127,22 @@ After the Elaboration part, the objective is having the System Architecture. In 
 Then, in Construction phase, all the rest of functional requirements can be found. This will be the longest phase including 9 iterations (it9 - it18).
 Finally, in the Transition part, final version and deployment can be found.
 
+
+Budget info per use case: [Project cost.pdf](https://github.com/user-attachments/files/23400225/Project.cost.pdf)
+Summary:
+| Phase           | Total Hours | Price per Hour | Total Price  |
+|-----------------|--------------:|----------------:|--------------:|
+| Requirements    | 188          | 70,00 €         | 13.160,00 €    |
+| Analysis        | 168          | 50,00 €         | 8.400,00 €    |
+| Design          | 232          | 35,00 €         | 8.120,00 €   |
+| Implementation  | 274          | 25,00 €         | 6.850,00 €   |
+| Testing         | 218          | 7,00 €         | 1.525,00 €    |
+| Inception       | —            | —               | 1.000,00 €    |
+| Transition      | —            | —               | 2.000,00 €    |
+| **TOTAL BUDGET**|              |                 | **41055,00 €** |
+
+
+
 To sum up our project has:
 * Total hours: 792 h
-* Total cost: 52780€
+* Total cost: 41055€
