@@ -123,12 +123,13 @@ This architecture facilitates scalability, maintenance, and integration with oth
 The project will be divided in the 4 phases seen in UDP:
 
 The first part, Inception, named as it0,  is done in this Wiki Page.
-After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 7 iterations, one per each uc with prio 1 (it1 - it8)
-Then, in Construction phase, all the rest of functional requirements can be found. This will be the longest phase including 9 iterations (it9 - it18).
-Finally, in the Transition part, final version and deployment can be found.
+After the Elaboration part, the objective is having the System Architecture. In our problem, this is having all Functional Requirements with Priority 1. This will last 7 iterations, one per each uc with prio 1 (it1 - it7)
+Then, in Construction phase, all the rest of functional requirements can be found. This will be the longest phase including 9 iterations (it8 - it16).
+Finally, in the Transition part, final version and deployment can be found (it 17).
 
 
 Budget info per use case: [Project cost.pdf](https://github.com/user-attachments/files/23400225/Project.cost.pdf)
+
 Summary:
 | Phase           | Total Hours | Price per Hour | Total Price  |
 |-----------------|--------------:|----------------:|--------------:|
@@ -142,7 +143,8 @@ Summary:
 | **TOTAL BUDGET**|              |                 | **41055,00 €** |
 
 
+<img width="1297" height="259" alt="image" src="https://github.com/user-attachments/assets/a22c63ce-dc96-4f9e-bb33-76067b234e72" />
 
 To sum up our project has:
-* Total hours: 792 h
+* Total hours: 990 h
 * Total cost: 41055€
