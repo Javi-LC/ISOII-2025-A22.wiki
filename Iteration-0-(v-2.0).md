@@ -108,7 +108,7 @@ This architecture facilitates scalability, maintenance, and integration with oth
 
 ### Use Case Diagram per role:
 * For Student (UC 1, 2, 3, 4, 5)
-<img width="631" height="367" alt="image" src="https://github.com/user-attachments/assets/08b45bb0-7859-4310-9fa7-cc3c781dfc42" />
+<img width="646" height="341" alt="image" src="https://github.com/user-attachments/assets/e22a94e9-e142-41ca-9618-3cb1f0699c20" />
 
 * For Faculty/Researcher (UC 6, 7, 8, 9)
 <img width="598" height="355" alt="image" src="https://github.com/user-attachments/assets/c4993a65-a616-4195-8ee5-849b2a04302d" />
