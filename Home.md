@@ -1,4 +1,3 @@
-estoy editando una wiki de github, me gustaría que ese logo se viera un pelin mas grande y mas abajo, respecto a "participants", aqui te adjunto el codigo en markdown
 # Welcome to the ISO_II_LAB wiki!
 ## <img src="https://github.com/user-attachments/assets/ec62da33-0030-4749-bccf-bc9ebf88d7b3" width="42" height="42" alt="image" style="vertical-align: middle; margin-right: 10px; margin-bottom: 6px; "> Participants
 - JESÚS ALISES RICO
