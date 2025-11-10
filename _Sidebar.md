@@ -1,6 +1,6 @@
 # Index
 
-- [Home](#/Home)  
+- [Home](Home)  
 - [Participants](#participants)  
 - [Branch Design](~/branch-design)  
 - [Iteration 0](#/iteration-0)  
