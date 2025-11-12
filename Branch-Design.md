@@ -1,4 +1,3 @@
-
 # 🌿 Branch Design & Standardisation
 
 ## 🧭 Branch Design
@@ -28,13 +27,13 @@ gitGraph
 
   %% ---- Server work ----
   checkout Component_N_Server
-branch Component_N_Server_fix
+  commit id: "Component_N_Server_Requirements_Phase"
+  commit id: "Component_N_Server_Design_Phase"
+  branch Component_N_Server_fix
   checkout Component_N_Server_fix
   commit id: "Fixed the functionality of"
   checkout Component_N_Server
   merge Component_N_Server_fix
-  commit id: "Component_N_Server_Requirements_Phase"
-  commit id: "Component_N_Server_Design_Phase"
 
   checkout Component_N
   merge Component_N_Server
@@ -43,6 +42,12 @@ branch Component_N_Server_fix
   checkout Component_N_Client
   commit id: "Component_N_Client_Requirements_Phase"
   commit id: "Component_N_Client_Design_Phase"
+
+  branch Component_N_Client_fix
+  checkout Component_N_Client_fix
+  commit id: "Fixed the functionality of client"
+  checkout Component_N_Client
+  merge Component_N_Client_fix
 
   checkout Component_N
   merge Component_N_Client
@@ -75,18 +80,26 @@ branch Component_N_Server_fix
 
 - **`Component_N_Client`**  
   Branch dedicated to the **Client-side** logic of component `N`.  
+
+- **`Component_N_Server_fix` / `Component_N_Client_fix`**  
+  Temporary fix branches created from the corresponding `Component_N_Server` or `Component_N_Client` branch to address bugs, issues, or quick corrections during any development phase.  
+  - These branches are short-lived and merged back into their parent system branch once the fix is verified.  
+  - They allow isolated debugging without polluting the main phase commits.
+
 ### 🔹 Merge Flow Summary
 
 1. Work starts from `develop`.
 2. Create or update the corresponding `Component_N` branch.
 3. From `Component_N`, create `Component_N_Server` or `Component_N_Client`.
-4. Work and commit changes within that branch.
-5. When the component’s part is stable:
+4. If a fix is needed during development, create `Component_N_Server_fix` or `Component_N_Client_fix` from the active system branch.
+5. Work and commit changes within that branch (including fix branches).
+6. When the component’s part (or fix) is stable:
+   - Merge fix branches back into their parent system branch (`Component_N_Server` or `Component_N_Client`).
    - Merge back into `Component_N`.
    - Merge `Component_N` into `develop`.
    - After validation, `develop` merges into `main` for release.
 
-This hierarchy allows **parallel development**, **clear separation of concerns**, and **traceability** across client and server modules.
+This hierarchy allows **parallel development**, **clear separation of concerns**, **traceability** across client and server modules, and **safe handling of fixes** without disrupting phase-based workflows.
 
 
 ---
@@ -99,15 +112,25 @@ To maintain clarity and uniformity across commits, all contributors must follow 
 
 - All **component branches** must follow the format:
 
-Component_N_System
+`Component_N_System`
 
 where:
 - `N` → the number of the component.  
 - `System` → either `Server` or `Client`.  
 
-Example:  
+- All **fix branches** must follow the format:
+
+`Component_N_System_fix`
+
+where:
+- `N` and `System` follow the same rules as above.  
+- These are created only when needed for bug fixes or corrections.
+
+**Examples:**  
 - `Component_4_Server`  
-- `Component_4_Client`
+- `Component_4_Client`  
+- `Component_4_Server_fix`  
+- `Component_4_Client_fix`
 
 ---
 
@@ -115,9 +138,7 @@ Example:
 
 Each component branch (`Component_N_System`) will contain **five main commits**, corresponding to the main development phases:
 
-
-Component N System <Phase> Phase
-
+`Component N System <Phase> Phase`
 
 Where:
 - `N` → number of the component.  
@@ -133,8 +154,10 @@ Where:
 - `Component 4 Server Requirements Phase`
 - `Component 4 Server Analysis Phase`  
 - `Component 4 Server Design Phase`
-- `Component 4 Server Implementation Phase`  
+- `Component 4 Server Implementation Phase`
 - `Component 4 Server Testing Phase`  
+
+**Fix branch commits** can use descriptive messages (e.g., `Fixed the functionality of authentication endpoint`), as they are temporary and not part of the phased structure.
 
 ---
 
@@ -148,10 +171,11 @@ For clarity and simplicity, **no labels** are used on commits — only on releas
 
 ### ✅ Summary Table
 
-| Type | Format | Example |
-|------|---------|----------|
-| Component Branch | `Component_N_System` | `Component_4_Server` |
-| Main Commit | `Component N System <Phase> Phase` | `Component 4 Server Design Phase` |
+| Type              | Format                        | Example                          |
+|-------------------|-------------------------------|----------------------------------|
+| Component Branch  | `Component_N_System`          | `Component_4_Server`             |
+| Fix Branch        | `Component_N_System_fix`      | `Component_4_Server_fix`         |
+| Main Commit       | `Component N System <Phase> Phase` | `Component 4 Server Design Phase` |
 
 ---
 
