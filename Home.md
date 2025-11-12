@@ -1,5 +1,5 @@
 # Welcome to the ISO_II_LAB wiki!
-## <img src="https://github.com/user-attachments/assets/ec62da33-0030-4749-bccf-bc9ebf88d7b3" width="42" height="42" alt="image" style="vertical-align: middle; margin-right: 10px; margin-bottom: 6px; "> Participants
+## <img src="https://github.com/user-attachments/assets/ec62da33-0030-4749-bccf-bc9ebf88d7b3" width="20" height="20" alt="image" style="vertical-align: middle; margin-right: 10px; margin-bottom: 6px; "> Participants
 - JESÚS ALISES RICO
 - RUBÉN CALZADO CHACÓN
 - SARDOR KURBONMURODOV
