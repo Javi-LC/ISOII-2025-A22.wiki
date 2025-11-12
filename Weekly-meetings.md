@@ -123,10 +123,10 @@ After the restructuration of the UCs we can't continue working on the components
 | ------------------------ | --------------------- |
 | Javier López Cabrera     | UC 1                  |
 | Aitor Rufián Muñoz       | UC 2                  |
-| Jesús Alises Rico        | UC 9                  |
-| Rubén Calzado Chacón     | UC 10                 |
-| Sardor Kurbonmurodov     | UC 11                 |
-| Gonzalo López Rodríguez  | UC 13                 |
+| Jesús Alises Rico        | UC 10                 |
+| Rubén Calzado Chacón     | UC 11                 |
+| Sardor Kurbonmurodov     | UC 12                 |
+| Gonzalo López Rodríguez  | UC 14                 |
 | Marcos Galán Rodríguez   | UC 7                  |
 
 ### New version of the Iteration 0
