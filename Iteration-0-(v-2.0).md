@@ -133,9 +133,15 @@ The project will be divided in the 4 phases seen in UDP:
 
 4.- Finally, in the Transition part, final version and deployment can be found (it 17).
 
-* Agenda agreed: [Agenda.xlsx](https://github.com/user-attachments/files/23401561/Agenda.xlsx)
+* Agenda agreed: [Agenda.csv](https://github.com/user-attachments/files/23507986/Planing.csv)
 
-<img width="1299" height="258" alt="image" src="https://github.com/user-attachments/assets/4e7f9a9e-d530-44cf-ab50-4bbd4c7df56c" />
+
+<img width="1822" height="405" alt="image" src="https://github.com/user-attachments/assets/3aaceabb-b87f-4752-84ac-3c03cac408a0" />
+
+> [!NOTE]
+> **Schedule Update:** We need to adjust our timeline. Due to some necessary changes we are making after identifying errors in parts of the initial design, we must postpone the alpha version delivery by one week.
+>
+> The new planned delivery date is **21/11/25**.
 
 * Budget info per phase:
 
