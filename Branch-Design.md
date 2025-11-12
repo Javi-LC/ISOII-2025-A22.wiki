@@ -28,6 +28,11 @@ gitGraph
 
   %% ---- Server work ----
   checkout Component_N_Server
+branch Component_N_Server_fix
+  checkout Component_N_Server_fix
+  commit id: "Fixed the functionality of"
+  checkout Component_N_Server
+  merge Component_N_Server_fix
   commit id: "Component_N_Server_Requirements_Phase"
   commit id: "Component_N_Server_Design_Phase"
 
