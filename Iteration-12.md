@@ -3,6 +3,7 @@
 - The following Functional Requirements were mapped to Use case 1 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550).
   - **FR.20**: Manage loans and returns.
   - **FR.21**: Control reservations and renewals.
+
 This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 # 📚 Index
