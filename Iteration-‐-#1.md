@@ -7,11 +7,11 @@
 This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 # 📚 Index
-1. 🔴 **Requirements** phase - [Go to](#requirements)
-1. 🟡 **Analysis** phase - [Go to](#analysis)
-1. 🟢 **Design** phase - [Go to](#design)
-1. 🔵 **Implementation** phase - [Go to](#implementation)
-1. 🟣 **Testing** phase - [Go to](#testing)
+1. 🔴 **Requirements** phase - [Go to](#1--requirements)
+1. 🟡 **Analysis** phase - [Go to](#2--analysis)
+1. 🟢 **Design** phase - [Go to](#3--design)
+1. 🔵 **Implementation** phase - [Go to](#4--implementation)
+1. 🟣 **Testing** phase - [Go to](#5--testing)
 ---
 ## 1. 🔴 Requirements
 > This phase includes the development of the following task on our visual paradigm file.
