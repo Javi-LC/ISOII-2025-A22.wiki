@@ -1,9 +1,5 @@
- <p align="right">
-  <img src="https://img.shields.io/badge/DONE%20BY%3A-GONZALO%20LÓPEZ-E3C2A6?style=flat-square&labelColor=555555" alt="Done By Gonzalo López">
-</p>
-
 # `Iteration 6`
-
+> <img src="https://img.shields.io/badge/DONE%20BY%3A-GONZALO%20LÓPEZ-E3C2A6?style=flat-square&labelColor=555555" alt="Done By Gonzalo López">
 ## What has been done in this iteration?
 The Use Case 14 has been mapped with the Functional Requirements: 24,25 and 29 , defined at [Iteration #0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)#4-for-system-administrators). This Use Case will be used in both our Client Application (Desktop Application) and our Server Application.
 
@@ -17,30 +13,111 @@ Since this iteration is part of Elaboration Phase, it means it is being develope
 1. 🟣 **Testing** phase - [Go to](#5--testing)
 ---
 ## 1. 🔴 Requirements
-* TEXTUAL ANALYSIS
+### TEXTUAL ANALYSIS
 In this case the client and the server app servers the same cases:
+
 <img width="717" height="169" alt="image" src="https://github.com/user-attachments/assets/0a255fcc-fecd-4fa0-ab53-7925d3d8b4d7" />
+
 <img width="374" height="141" alt="image" src="https://github.com/user-attachments/assets/5ca5f30b-78d2-4afa-8c4f-9d871e0e4bd6" />
 
-* USE CASE DIAGRAMS
-    * CLIENT
+### USE CASE DIAGRAMS
+* CLIENT
 
-      <img width="1058" height="524" alt="image" src="https://github.com/user-attachments/assets/8b69cb50-79d3-4890-8745-a961204c7b07" />
+<img width="1058" height="524" alt="image" src="https://github.com/user-attachments/assets/8b69cb50-79d3-4890-8745-a961204c7b07" />
 
-    * SERVER
+* SERVER
 
-      <img width="928" height="441" alt="image" src="https://github.com/user-attachments/assets/1033f637-dcb1-41bf-9f14-3667f5138d02" />
+<img width="928" height="441" alt="image" src="https://github.com/user-attachments/assets/1033f637-dcb1-41bf-9f14-3667f5138d02" />
 
-* BASIC WORKFLOW
+### BASIC WORKFLOW
+
+* **Client**
+    1.  The System Admin selects the option Manage System Updates, Role, Permissions or Configure the System Parameters.
+    2.  The app displays the corresponding interface related to the selected functionality.
+    3.  The user selects an action and the app sends a request to the server.
+    4.  The app receives the results from the server.
+    5.  The results are displayed on screen.
+
+* **Server**
+    1.  The server app receives a request from the client app.
+    2.  The server app validates the user token and checks if the user has the necessary permissions.
+    3.  If the user has no permission an error is sent back.
+    4.  If the user has permission the server contacts the DBSM to perform the required action.
+    5.  The server generates a response with the actual results of the action.
+    6.  The server sends the reply to the client app.
 
 ---
 ## 2. 🟡 Analysis
 
+### Static View's Class Diagram:
+* Server
+
+<img width="655" height="437" alt="image" src="https://github.com/user-attachments/assets/2258bcd2-b95f-41fb-b713-3b8b9b4a2109" />
+
+
+* Client
+
+<img width="671" height="478" alt="image" src="https://github.com/user-attachments/assets/5a2d8b5b-1ade-4ea9-acbf-e561f07128d2" />
+
+
+### Dynamic View's Communication Diagram
+* Server
+
+* Client
+    * Manage Role:
+
+      <img width="699" height="160" alt="image" src="https://github.com/user-attachments/assets/4a928898-53e4-41a0-b1c1-a62503e7ab7b" />
+
+    * Manage System Update:
+
+      <img width="802" height="184" alt="image" src="https://github.com/user-attachments/assets/cd986851-9413-45ce-905b-3dce632f3827" />
+
+    * Configure System Parameters:
+
+      <img width="798" height="191" alt="image" src="https://github.com/user-attachments/assets/c2d0c8a0-c786-42d0-b36e-1be4cd706699" />
+
+
 ---
 ## 3. 🟢 Design
+
+### Static 
+
+* Server
+
+* Client
+
+<img width="1538" height="637" alt="image" src="https://github.com/user-attachments/assets/b14bd7ac-2f68-4bbb-9830-7c78c0f0a976" />
+
+
+###  Dynamic
+
+* Server
+
+* Client
+    * Manage Role:
+
+      <img width="790" height="654" alt="image" src="https://github.com/user-attachments/assets/35ec5ba0-7eb7-43e7-b049-36bd806b09f0" />
+
+    * Manage System Update:
+
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/99f7c177-6ea4-40ce-bce3-faef88628adf" />
+
+    * Configure System Parameters:
+
+      <img width="827" height="551" alt="image" src="https://github.com/user-attachments/assets/cee7fa56-5f15-4afe-8528-c84531c02a2a" />
+
 
 ---
 ## 4. 🔵 Implementation
 
 ---
 ## 5. 🟣 Testing
+
+---
+# Imputation table
+> Here is stated the Imputation Table for this iteration. It will be updated with the progress.
+
+| Requirements | Analysis | Design | Implementation | Testing | **Total** |
+|--------------|--------------|--------------|--------------|--------------|--------------|
+| 3 hours | 10 hours | 14 hours | No Data | No Data | **27 hours** |
+| 210€ | 500€| 490€ | No Data | No Data | **1200€** |
