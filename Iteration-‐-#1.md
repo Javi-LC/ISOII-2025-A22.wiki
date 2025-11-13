@@ -17,19 +17,25 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 > This phase includes the development of the following task on our visual paradigm file.
 
 - **Textual Analysis** of the requirements. Equal for 💻 Client and ☁️ Server
+
 <img width="983" height="443" alt="image" src="https://github.com/user-attachments/assets/a02e29e6-0163-450a-a274-5a59ff292b7f" />
+
 - **Use Case Diagram**
 
   - ☁️ Server
+
     <img width="1389" height="616" alt="image" src="https://github.com/user-attachments/assets/5a717fda-640a-4530-8f38-800fab06a70c" />
   - 💻 Client
+
     <img width="1093" height="488" alt="image" src="https://github.com/user-attachments/assets/09829347-39ca-4f7c-8db2-4649ae9390ff" />
 
 - **Basic Workflow**
 
   - ☁️ Server
+
     <img width="692" height="158" alt="image" src="https://github.com/user-attachments/assets/877d3a30-cbca-43fb-93bb-bb2cef729758" />
   - 💻 Client
+
     <img width="597" height="264" alt="image" src="https://github.com/user-attachments/assets/83286401-7417-4f15-abf4-8f0955aa47a1" />
 ---
 > Como dicen los gitanos, el pecho pa las balas ~ Ismael 2025
