@@ -92,5 +92,5 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
 | 4 hours | 10 hours | 14 hours | No Data | No Data | **28 hours** |
-| 280€ | 500€| 490€ | No Data | No Data | **1270** |
+| 280€ | 500€| 490€ | No Data | No Data | **1270€** |
 
