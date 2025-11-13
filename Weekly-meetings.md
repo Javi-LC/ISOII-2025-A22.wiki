@@ -133,3 +133,38 @@ After the restructuration of the UCs we can't continue working on the components
 With the new tables and the a new version of the [VP general diagrams](https://github.com/Javi-LC/ISOII-2025-A22/issues/13) also in this new version we integrate a [agenda](https://github.com/Javi-LC/ISOII-2025-A22/issues/14) all this new issues are unified into [one](https://github.com/Javi-LC/ISOII-2025-A22/issues/12) for better traceability of the project
 
 **The next meeting will be hold the 12th of november at 17:00**
+
+# Fifth Project Meeting
+
+[WeeklyMeeting-11-12-25.csv](https://github.com/user-attachments/files/23532227/Weekly.meeting.-.Informe.de.asistencia.11-12-25.csv)
+
+**Date:** 12/11/2025
+
+This page documents the decisions made and tasks assigned during the team's first meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Gonzalo López Rodríguez
+* Marcos Galán Rodríguez
+
+## Key Points Discussed
+
+### 1. Change in Planning (Alpha Version)
+
+It has been decided to **delay the Alpha version delivery to the 21st** (21/11/2025).
+
+**Reasons:**
+* More time is needed for the correct implementation of testing.
+* It is necessary to finalize more details about the branch design. ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/25))
+* The correct way to create the wiki for each component must be defined.
+
+### 2. Preparation for the submitting of the theoretical exercise 1 
+Tasks assigned to prepare for this Friday's delivery (14/11/2025):
+* [ ] **Jesús:** Create the quality management wiki. [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/22)
+* [ ] **Aitor:** Complete the "old versions" page. [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/23)
+* [ ] **Ruben:** Do the project report (memoria).
+* [ ] **Marcos:** Prepare version 2.1 of Iteration 0 (updating the alpha version date). [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/24)
