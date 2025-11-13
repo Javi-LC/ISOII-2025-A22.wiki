@@ -168,3 +168,5 @@ Tasks assigned to prepare for this Friday's delivery (14/11/2025):
 * [ ] **Aitor:** Complete the "old versions" page. [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/23)
 * [ ] **Ruben:** Do the project report (memoria).
 * [ ] **Marcos:** Prepare version 2.1 of Iteration 0 (updating the alpha version date). [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/24)
+
+**The next meeting will be hold the 20th of november at 17:00**
