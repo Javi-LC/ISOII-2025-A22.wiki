@@ -38,6 +38,29 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="597" height="264" alt="image" src="https://github.com/user-attachments/assets/83286401-7417-4f15-abf4-8f0955aa47a1" />
 ---
+## 1. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1164" height="624" alt="image" src="https://github.com/user-attachments/assets/001e7ceb-5f2d-48b1-b13d-6695c9104f3c" />
+
+  - 💻 Client
+
+    <img width="1287" height="551" alt="image" src="https://github.com/user-attachments/assets/fc27cc4f-ce5b-4efc-92b7-ffe27c4f3630" />
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    <img width="1293" height="496" alt="image" src="https://github.com/user-attachments/assets/51ee9f6c-7fbc-4fc3-92a2-ba3da81150aa" />
+
+  - 💻 Client
+
+    <img width="1000" height="711" alt="image" src="https://github.com/user-attachments/assets/0f408589-127a-44a2-8ac2-a013c62b2280" />
+---
 > Como dicen los gitanos, el pecho pa las balas ~ Ismael 2025
 ---
 # Imputation table
@@ -45,6 +68,6 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours | No Data | No Data | No Data | No Data | **4 hours** |
-| 280€ | No Data | No Data | No Data | No Data | **280€** |
+| 4 hours | 10 hours | No Data | No Data | No Data | **14 hours** |
+| 280€ | 500€| No Data | No Data | No Data | **780€** |
 
