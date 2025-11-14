@@ -77,8 +77,8 @@
 ## Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress.
 
-| Requirements | Analysis     | Design       | Design       | Design       | Design       |
-|--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours      | 10 hours     | 14 hours     | No data      | No data      | No data      |
-| 280€         | 500€         | 490€         | No data      | No data      | No data      |
+| Requirements | Analysis     | Design       | Implementation | Testing      | Total        |
+|--------------|--------------|--------------|--------------  |--------------|--------------|
+| 4 hours      | 10 hours     | 14 hours     | No data        | No data      | 18 hours     |
+| 280€         | 500€         | 490€         | No data        | No data      | 1270€        |
 
