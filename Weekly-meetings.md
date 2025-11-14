@@ -121,13 +121,13 @@ After the restructuration of the UCs we can't continue working on the components
 
 | Team Member              | Assigned Requirements |
 | ------------------------ | --------------------- |
-| Javier López Cabrera     | UC 1                  |
-| Aitor Rufián Muñoz       | UC 2                  |
-| Jesús Alises Rico        | UC 10                 |
-| Rubén Calzado Chacón     | UC 11                 |
-| Sardor Kurbonmurodov     | UC 12                 |
-| Gonzalo López Rodríguez  | UC 14                 |
-| Marcos Galán Rodríguez   | UC 7                  |
+| Javier López Cabrera     | [UC 1](https://github.com/Javi-LC/ISOII-2025-A22/issues/15)                  |
+| Aitor Rufián Muñoz       | [UC 2](https://github.com/Javi-LC/ISOII-2025-A22/issues/16)                  |
+| Jesús Alises Rico        | [UC 10](https://github.com/Javi-LC/ISOII-2025-A22/issues/17)                 |
+| Rubén Calzado Chacón     | [UC 11](https://github.com/Javi-LC/ISOII-2025-A22/issues/18)                 |
+| Sardor Kurbonmurodov     | [UC 12](https://github.com/Javi-LC/ISOII-2025-A22/issues/19)                 |
+| Gonzalo López Rodríguez  | [UC 14](https://github.com/Javi-LC/ISOII-2025-A22/issues/20)                 |
+| Marcos Galán Rodríguez   | [UC 7](https://github.com/Javi-LC/ISOII-2025-A22/issues/21)                  |
 
 ### New version of the Iteration 0
 With the new tables and the a new version of the [VP general diagrams](https://github.com/Javi-LC/ISOII-2025-A22/issues/13) also in this new version we integrate a [agenda](https://github.com/Javi-LC/ISOII-2025-A22/issues/14) all this new issues are unified into [one](https://github.com/Javi-LC/ISOII-2025-A22/issues/12) for better traceability of the project
@@ -166,7 +166,7 @@ It has been decided to **delay the Alpha version delivery to the 21st** (21/11/2
 Tasks assigned to prepare for this Friday's delivery (14/11/2025):
 * [ ] **Jesús:** Create the quality management wiki. [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/22)
 * [ ] **Aitor:** Complete the "old versions" page. [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/23)
-* [ ] **Ruben:** Do the project report (memoria).
+* [ ] **Ruben and Javier:** Do the project report (memoria).
 * [ ] **Marcos:** Prepare version 2.1 of Iteration 0 (updating the alpha version date). [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/24)
 
 **The next meeting will be hold the 20th of november at 17:00**
