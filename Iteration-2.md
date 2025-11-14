@@ -4,14 +4,15 @@
   - **FR.3**: Reserve and renew loans of library materials.
   - **FR.5**: Manage loan history.
   - **FR.7**: Receive notifications regarding loan due dates and reservation availability.
+
 This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 # 📚 Index
-1. 🔴 **Requirements** phase - [Go to](#requirements)
-1. 🟡 **Analysis** phase - [Go to](#analysis)
-1. 🟢 **Design** phase - [Go to](#design)
-1. 🔵 **Implementation** phase - [Go to](#implementation)
-1. 🟣 **Testing** phase - [Go to](#testing)
+1. 🔴 **Requirements** phase - [Go to](#1--requirements)
+1. 🟡 **Analysis** phase - [Go to](#2--analysis)
+1. 🟢 **Design** phase - [Go to](#3--design)
+1. 🔵 **Implementation** phase - [Go to](#4--implementation)
+1. 🟣 **Testing** phase - [Go to](#5--testing)
 ---
 ## 1. 🔴 Requirements
 > This phase includes the development of the following task on our visual paradigm file.
@@ -42,10 +43,35 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="761" height="52" alt="{7DFCF128-AFBF-43E3-9B30-FF7E0D925CE0}" src="https://github.com/user-attachments/assets/ee1fc63f-1252-4cf1-a1a4-b79d11c2fe50" />
 
+---
+## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="673" height="314" alt="{9AD9D516-D068-4838-AEFB-28E0D85C85B3}" src="https://github.com/user-attachments/assets/70d63a17-eaa0-46d6-a6f8-bf551eccfc39" />
+
+  - 💻 Client
+
+    <img width="688" height="341" alt="{E56D24FD-AB74-499D-AA0B-630F7C11D5D4}" src="https://github.com/user-attachments/assets/4253c7cd-626e-4aca-a919-178bac5b04db" />
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    <img width="746" height="365" alt="{4504AC39-6A0D-49F3-896A-D47717AC9A42}" src="https://github.com/user-attachments/assets/e7d1d04c-fcc2-4bc7-a5a7-baedb28b4e2f" />
+
+  - 💻 Client
+
+    <img width="857" height="264" alt="{63B0ACEF-7373-4490-9588-20F116DD6BF6}" src="https://github.com/user-attachments/assets/0097f2f4-6b8a-4b20-adb7-a9d25485a12d" />
+---
+
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours | No Data | No Data | No Data | No Data | **6 hours** |
-| 580€ | No Data | No Data | No Data | No Data | **580€** |
+| 6 hours | 10 hours | No Data | No Data | No Data | **16 hours** |
+| 580€ | 500€ | No Data | No Data | No Data | **1080€** |
