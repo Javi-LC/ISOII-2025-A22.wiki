@@ -67,11 +67,33 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="857" height="264" alt="{63B0ACEF-7373-4490-9588-20F116DD6BF6}" src="https://github.com/user-attachments/assets/0097f2f4-6b8a-4b20-adb7-a9d25485a12d" />
 ---
+## 3. 🟢 Design
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1564" height="367" alt="{59AE17A3-4958-4F07-A282-378BAF05A50F}" src="https://github.com/user-attachments/assets/77103b06-8540-4644-8533-18a779a1a71d" />
+
+  - 💻 Client
+
+    <img width="1386" height="344" alt="{48C697B7-C884-4016-9300-3D0B7D490FAB}" src="https://github.com/user-attachments/assets/cf77d651-bf4e-4398-a86d-635d6394ddf6" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+    <img width="778" height="478" alt="{2094FA76-51FF-49CB-AB03-58DB54B2A45E}" src="https://github.com/user-attachments/assets/29440b05-f985-44be-a4a9-ad2859618c8a" />
+
+  - 💻 Client
+
+    <img width="778" height="611" alt="{74D3931D-537C-4CA5-9261-8E61F3559052}" src="https://github.com/user-attachments/assets/c4329cd3-94f3-4f55-ac05-549cc2ce6cdb" />
 
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours | 10 hours | No Data | No Data | No Data | **16 hours** |
-| 580€ | 500€ | No Data | No Data | No Data | **1080€** |
+| 6 hours | 10 hours | 13 hours | No Data | No Data | **29 hours** |
+| 580€ | 500€ | 455€ | No Data | No Data | **1535€** |
