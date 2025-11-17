@@ -10,6 +10,6 @@
 - [Iteration 0 (v 2.1)](Iteration-0-(v-2.1))  
 - [Iteration 1](Iteration-‐-%231)
 - [Iteration 2](Iteration-2)
+- [Iteration 4](Iteration-11)
+- [Iteration 5](Iteration-12)
 - [Iteration 6](Iteration-6)
-- [Iteration 11](Iteration-11)
-- [Iteration 12](Iteration-12)
