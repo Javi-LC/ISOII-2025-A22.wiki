@@ -108,11 +108,22 @@ In this case the client and the server app servers the same cases:
 ###  Dynamic
 
 * Server
+    * Manage Role:
+
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/5071fbe8-2fbd-4bcc-a64e-3558c77a239b" />
+
+    * Manage System Update:
+
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/1f4c1dc8-9880-41d6-9349-c09217d2b45b" />
+
+    * Configure System Parameters:
+
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/d90029ba-43fb-4693-9b9e-34d3608fae7d" />
 
 * Client
     * Manage Role:
 
-      <img width="790" height="654" alt="image" src="https://github.com/user-attachments/assets/35ec5ba0-7eb7-43e7-b049-36bd806b09f0" />
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/35ec5ba0-7eb7-43e7-b049-36bd806b09f0" />
 
     * Manage System Update:
 
@@ -120,7 +131,7 @@ In this case the client and the server app servers the same cases:
 
     * Configure System Parameters:
 
-      <img width="827" height="551" alt="image" src="https://github.com/user-attachments/assets/cee7fa56-5f15-4afe-8528-c84531c02a2a" />
+      <img width="812" height="509" alt="image" src="https://github.com/user-attachments/assets/cee7fa56-5f15-4afe-8528-c84531c02a2a" />
 
 
 ---
