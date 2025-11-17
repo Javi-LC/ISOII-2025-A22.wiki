@@ -23,7 +23,7 @@ In this case the client and the server app servers the same cases:
 ### USE CASE DIAGRAMS
 * CLIENT
 
-<img width="1058" height="524" alt="image" src="https://github.com/user-attachments/assets/8b69cb50-79d3-4890-8745-a961204c7b07" />
+<img width="928" height="441" alt="image" src="https://github.com/user-attachments/assets/8b69cb50-79d3-4890-8745-a961204c7b07" />
 
 * SERVER
 
@@ -57,24 +57,37 @@ In this case the client and the server app servers the same cases:
 
 * Client
 
-<img width="671" height="478" alt="image" src="https://github.com/user-attachments/assets/5a2d8b5b-1ade-4ea9-acbf-e561f07128d2" />
+<img width="655" height="437" alt="image" src="https://github.com/user-attachments/assets/5a2d8b5b-1ade-4ea9-acbf-e561f07128d2" />
 
 
 ### Dynamic View's Communication Diagram
 * Server
 
-* Client
-    * Manage Role:
-
-      <img width="699" height="160" alt="image" src="https://github.com/user-attachments/assets/4a928898-53e4-41a0-b1c1-a62503e7ab7b" />
-
     * Manage System Update:
 
-      <img width="802" height="184" alt="image" src="https://github.com/user-attachments/assets/cd986851-9413-45ce-905b-3dce632f3827" />
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/5d1dd94b-99df-4403-a40c-576fd1527b1d" />
+
+    * Manage Role:
+
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/683a67dd-70e3-4260-95dc-d0cbd1ed6170" />
 
     * Configure System Parameters:
 
-      <img width="798" height="191" alt="image" src="https://github.com/user-attachments/assets/c2d0c8a0-c786-42d0-b36e-1be4cd706699" />
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/323b809c-47bc-4a68-a5b9-f8284c6a3ff5" />
+
+
+* Client
+    * Manage Role:
+
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/4a928898-53e4-41a0-b1c1-a62503e7ab7b" />
+
+    * Manage System Update:
+
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/cd986851-9413-45ce-905b-3dce632f3827" />
+
+    * Configure System Parameters:
+
+      <img width="903" height="202" alt="image" src="https://github.com/user-attachments/assets/c2d0c8a0-c786-42d0-b36e-1be4cd706699" />
 
 
 ---
@@ -83,6 +96,9 @@ In this case the client and the server app servers the same cases:
 ### Static 
 
 * Server
+
+<img width="1538" height="637" alt="image" src="https://github.com/user-attachments/assets/26f84d05-1bd1-4101-a987-d636861eb4fd" />
+
 
 * Client
 
