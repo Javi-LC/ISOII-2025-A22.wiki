@@ -1,5 +1,3 @@
-![alt](url)
-
 # ⚙️ Steps done in `Iteration 5`
 
 > 🥷🏼 By **Sardor Kurbonmurodov**
