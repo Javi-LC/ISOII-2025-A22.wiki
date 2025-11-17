@@ -137,6 +137,20 @@ In this case the client and the server app servers the same cases:
 ---
 ## 4. 🔵 Implementation
 
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/689378f6-5c49-4498-a116-7f3c9e9728f3" />
+<img width="238" height="238" alt="image" src="https://github.com/user-attachments/assets/547f29a2-4242-4713-af60-24efaad92ae3" />
+
+
+### Allocated time
+
+| Date | Start-Time | End-Time | Total Time | Concept | Iterationn |
+|--------------|--------------|--------------|--------------|--------------|--------------|
+| 14/11/25 | 16:00 | 18:00 | 2h | Fast Forwarding | it 6 |
+| 15/11/25 | 15:00 | 22:00 | 7h | Implementation functionalities | it 6 |
+| 16/11/25 | 11:00 | 20:00 | 9h | End implementation | it 6 |
+
 ---
 ## 5. 🟣 Testing
 
@@ -146,5 +160,5 @@ In this case the client and the server app servers the same cases:
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 3 hours | 10 hours | 14 hours | No Data | No Data | **27 hours** |
-| 210€ | 500€| 490€ | No Data | No Data | **1200€** |
+| 3 hours | 10 hours | 14 hours | 18 | No Data | **27 hours** |
+| 210€ | 500€| 490€ | No Data | 450 | **1650€** |
