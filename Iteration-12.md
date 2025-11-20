@@ -59,10 +59,12 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 ### 🔍 Static View – Class Diagram
 
 - ☁️ Server  
-  ![Server Class Diagram](sandbox:/mnt/data/class_diagram.png)
+
+<img width="770" height="693" alt="Снимок экрана 2025-11-20 в 09 40 48" src="https://github.com/user-attachments/assets/cf50561c-62f2-4a1d-a138-2b7679823f19" />
 
 - 💻 Client  
-  *Mirrors data representation and calls service interfaces, but no DB models*
+
+<img width="1005" height="690" alt="Снимок экрана 2025-11-20 в 09 33 03" src="https://github.com/user-attachments/assets/721e02b4-dbda-43f7-a3d5-18c226a37160" />
 
 ---
 
