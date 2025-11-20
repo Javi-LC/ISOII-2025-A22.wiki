@@ -67,24 +67,6 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 ---
 
-## 4. 🔵 Implementation
-
-Implementation details are tracked in these GitHub Issues:
-- `#23`: Implement LoanService logic
-- `#24`: REST Controller for loan/reservation
-- `#25`: Client-side loan form and validation
-
----
-
-## 5. 🟣 Testing
-
-Planned test coverage with:
-- JUnit tests for `LoanService`, `ReservationService`
-- Jacoco report will be attached in Test Phase
-- Client tested using simulated user actions (e.g., reserving/returning books)
-
----
-
 ## 📊 Imputation Table
 
 | Phase           | Hours | Cost (€) |
