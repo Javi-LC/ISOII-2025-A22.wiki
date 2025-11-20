@@ -32,10 +32,25 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 ### 📌 Use Case Diagram
 
 - ☁️ Server  
-  ![Server Use Case Diagram](sandbox:/mnt/data/use_case_diagram.png)
 
-- 💻 Client  
-  *(Follows similar structure with client-side interactions like scan input, confirm UI, etc.)*
+<img width="861" height="349" alt="Снимок экрана 2025-11-20 в 09 16 02" src="https://github.com/user-attachments/assets/54095ba6-7ce7-41ed-98c3-9b0d532118e1" />
+
+- 💻 Client 
+ 
+<img width="835" height="407" alt="Снимок экрана 2025-11-20 в 09 17 29" src="https://github.com/user-attachments/assets/4030b051-f2af-4c92-b70e-a7ba8b28cbb5" />
+
+
+- **Basic Workflow**
+
+  - ☁️ Server
+
+<img width="794" height="188" alt="Снимок экрана 2025-11-20 в 09 15 03" src="https://github.com/user-attachments/assets/496ed99e-170a-4320-9b68-12ab2a662f4b" />
+
+
+  - 💻 Client
+
+<img width="485" height="113" alt="Снимок экрана 2025-11-20 в 09 09 39" src="https://github.com/user-attachments/assets/bec6e1db-babf-48e2-851a-ac3ca09e1c3a" />
+
 
 ---
 
