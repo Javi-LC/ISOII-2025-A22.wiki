@@ -99,5 +99,5 @@ Planned test coverage with:
 
 ---
 
-> 🗨️ *"Como dicen los gitanos, el pecho pa las balas"*  
+> 🗨️ *"I am sorry but I have to tell this in Spanish"*  
 > — Ismael, 2025
