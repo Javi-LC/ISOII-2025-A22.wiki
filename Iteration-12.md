@@ -82,9 +82,27 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 ## 3. 🟢 Design
 
-- Interfaces created: `LoanService`, `ReservationService`  
-- Client UI integrates with service layer using MVC design  
-- Server follows layered architecture using DAO + Service patterns
+> Interfaces created: `LoanService`, `ReservationService`  
+> Client UI integrates with service layer using MVC design  
+> Server follows layered architecture using DAO + Service patterns
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+<img width="1279" height="388" alt="Снимок экрана 2025-11-20 в 12 08 41" src="https://github.com/user-attachments/assets/641a1bd0-4c8e-4338-95a7-c5c964cfebf4" />
+
+  - 💻 Client
+
+<img width="1130" height="365" alt="Снимок экрана 2025-11-20 в 11 33 42" src="https://github.com/user-attachments/assets/e15a318f-0485-4a6e-bcd5-48ac8d778da5" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+
+
+  - 💻 Client
 
 ---
 
