@@ -22,6 +22,8 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 > Common for both Client and Server
 
+![alt](<img width="571" height="461" alt="Снимок экрана 2025-11-20 в 09 00 07" src="https://github.com/user-attachments/assets/92878f20-aa36-4838-ac27-6c0ec5d068ff" />)
+
 - Textual requirement analysis completed.
 - User stories derived for each use case (Loan / Return / Reservation / Renewal)
 
