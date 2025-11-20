@@ -10,11 +10,11 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 ---
 
 # 📚 Index
-1. 🔴 [Requirements](#1--requirements)  
-2. 🟡 [Analysis](#2--analysis)  
-3. 🟢 [Design](#3--design)  
-4. 🔵 [Implementation](#4--implementation)  
-5. 🟣 [Testing](#5--testing)  
+1. 🔴 **Requirements** phase - [Go to](#1--requirements)
+1. 🟡 **Analysis** phase - [Go to](#2--analysis)
+1. 🟢 **Design** phase - [Go to](#3--design)
+1. 🔵 **Implementation** phase - [Go to](#4--implementation)
+1. 🟣 **Testing** phase - [Go to](#5--testing)  
 
 ---
 
