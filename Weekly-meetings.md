@@ -75,7 +75,7 @@ We decided to work on the Representation of Use Cases in Visual Paradigm and do 
 
 **Date:** 31/10/2025
 
-This page documents the decisions made and tasks assigned during the team's second meeting.
+This page documents the decisions made and tasks assigned during the team's third meeting.
 
 ## Attendees
 
@@ -140,7 +140,7 @@ With the new tables and the a new version of the [VP general diagrams](https://g
 
 **Date:** 12/11/2025
 
-This page documents the decisions made and tasks assigned during the team's first meeting.
+This page documents the decisions made and tasks assigned during the team's fifth meeting.
 
 ## Attendees
 
@@ -169,4 +169,31 @@ Tasks assigned to prepare for this Friday's delivery (14/11/2025):
 * [ ] **Ruben and Javier:** Do the project report (memoria).
 * [ ] **Marcos:** Prepare version 2.1 of Iteration 0 (updating the alpha version date). [issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/24)
 
-**The next meeting will be hold the 20th of november at 17:00**
+**The next meeting will be hold the 19th of november at 17:00**
+
+# Sixth Project Meeting
+
+[WeeklyMeeting-11-19-25.csv](https://github.com/user-attachments/files/23659207/Weekly.meeting.-.Informe.de.asistencia.11-19-25.csv)
+
+**Date:** 19/11/2025
+
+This page documents the decisions made and tasks assigned during the team's sixth meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Gonzalo López Rodríguez
+* Marcos Galán Rodríguez
+
+## Key Points Discussed
+
+### Second Theoretical Work
+During the call we resolve some doubts about the problems that we have to resolve and talk about the pairs, the problems are going to be develop in [this repository](https://github.com/Aitor42/ISO2-2025-GrupoA2.2-Testing.git) and more precise information can be found in the wiki that we are going to develop in the future
+
+### Branching decision
+After the email recived during this week talking about the branch desing we decided to maintain the actual desing. We decided that considering the time that will cost redoing the desing, creating the new branchs and assuring all the members understand the new desing, also the Alfa version date of release is this friday 21th so we don't want to reestructure another time the agenda and decided to continue the project as it is.
+
+**The next meeting will be hold the 26th of november at 17:00**
