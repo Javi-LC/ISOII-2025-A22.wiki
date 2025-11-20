@@ -1,5 +1,5 @@
 # ⚙️ Steps done in `Iteration 12` 
-> 🧑‍💻 Developed by **Sardor Kurbonmurodov**
+> 🧑‍💻 By **Sardor Kurbonmurodov**
 
 The following Functional Requirements are implemented in this iteration:
 
