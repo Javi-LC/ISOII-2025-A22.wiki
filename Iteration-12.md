@@ -100,9 +100,11 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
   - ☁️ Server
 
-
+<img width="1106" height="428" alt="Снимок экрана 2025-11-20 в 20 51 52" src="https://github.com/user-attachments/assets/51bfee2a-ae75-4246-9bf3-58a27e703ff4" />
 
   - 💻 Client
+
+<img width="1214" height="419" alt="Снимок экрана 2025-11-20 в 21 19 41" src="https://github.com/user-attachments/assets/f131a175-6e69-4572-89dc-e49620a56d43" />
 
 ---
 
