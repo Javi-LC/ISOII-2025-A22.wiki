@@ -71,10 +71,12 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 ### 🔁 Dynamic View – Sequence Diagram
 
 - ☁️ Server  
-  ![Server Sequence Diagram](sandbox:/mnt/data/sequence_diagram.png)
+
+<img width="1013" height="430" alt="Снимок экрана 2025-11-20 в 10 34 08" src="https://github.com/user-attachments/assets/88241b11-c38c-402a-b11b-4eac17ea7adf" />
 
 - 💻 Client  
-  *User input triggers methods like `requestLoan()` or `requestRenewal()`, then sends REST requests to the server*
+
+<img width="933" height="246" alt="Снимок экрана 2025-11-20 в 10 10 14" src="https://github.com/user-attachments/assets/ea0f7644-11d4-4f89-a8ab-9a4a1d4af371" />
 
 ---
 
