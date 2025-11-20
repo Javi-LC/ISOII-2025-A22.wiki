@@ -1,4 +1,4 @@
-# ⚙️ Iteration 12 – Manage Loans, Returns, Reservations, and Renewals  
+# ⚙️ Steps done in `Iteration 12` 
 > 🧑‍💻 Developed by **Sardor Kurbonmurodov**
 
 The following Functional Requirements are implemented in this iteration:
