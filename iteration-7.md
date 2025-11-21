@@ -95,11 +95,9 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 - ☁️ Server
   
-  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/eb034f26-6267-4f84-92b5-cf2aebd27297" />
 
 - 💻 Client
 
-  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/b90020a5-6c90-4102-a847-ac80be0bd855" />
 
 ---
 
