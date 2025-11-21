@@ -89,11 +89,25 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
   - 💻 Client
 
     <img width="778" height="611" alt="{74D3931D-537C-4CA5-9261-8E61F3559052}" src="https://github.com/user-attachments/assets/c4329cd3-94f3-4f55-ac05-549cc2ce6cdb" />
+---
+## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+- ☁️ Server
+  
+  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/eb034f26-6267-4f84-92b5-cf2aebd27297" />
+
+- 💻 Client
+
+  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/b90020a5-6c90-4102-a847-ac80be0bd855" />
+
+---
 
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours | 10 hours | 13 hours | No Data | No Data | **29 hours** |
-| 580€ | 500€ | 455€ | No Data | No Data | **1535€** |
+| 6 hours | 10 hours | 13 hours | 20 hours | No Data | **49 hours** |
+| 580€ | 500€ | 455€ | 500€ | No Data | **2035€** |
