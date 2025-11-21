@@ -67,3 +67,46 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 
 ## 3. 🟢 Design
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1323" height="486" alt="image" src="https://github.com/user-attachments/assets/afc73474-b41e-42f0-af56-740825395f17" />
+
+  - 💻 Client
+
+    <img width="1215" height="564" alt="image" src="https://github.com/user-attachments/assets/2657ad84-3ed9-4186-a2de-8876e99f98e4" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+    <img width="1052" height="478" alt="image" src="https://github.com/user-attachments/assets/a408d0d9-9c46-4cb8-b845-ad6dd7c6dc5a" />
+
+  - 💻 Client
+
+    <img width="1115" height="623" alt="image" src="https://github.com/user-attachments/assets/bf25c4fb-c694-41a7-b1f0-9b6adef8cb73" />
+---
+## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+- ☁️ Server
+  
+  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/eb034f26-6267-4f84-92b5-cf2aebd27297" />
+
+- 💻 Client
+
+  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/b90020a5-6c90-4102-a847-ac80be0bd855" />
+
+---
+
+# Imputation table
+> Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
+
+| Requirements | Analysis | Design | Implementation | Testing | **Total** |
+|--------------|--------------|--------------|--------------|--------------|--------------|
+| 6 hours | 10 hours | 13 hours | 10 hours | No Data | **39 hours** |
+| 580€ | 500€ | 455€ | 250€ | No Data | **1785€** |
