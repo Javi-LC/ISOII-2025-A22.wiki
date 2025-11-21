@@ -25,8 +25,45 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 - **Use Case Diagram**
 
   - ☁️ Server
+<img width="844" height="97" alt="image" src="https://github.com/user-attachments/assets/13d3cbcd-0185-4838-8db7-fd0d249eea5e" />
 
-    
+- 💻 Client 
+ 
+<img width="778" height="55" alt="image" src="https://github.com/user-attachments/assets/60da357c-2638-4ffd-8382-e566be269092" />
+
+- **Basic Workflow**
+
+  - ☁️ Server
+
+    <img width="747" height="104" alt="{9EE0E3D6-945A-41BD-91DD-F2CAC3395FC3}" src="https://github.com/user-attachments/assets/e3eccf06-8e47-45fe-918e-80c19d270589" />
+
+  - 💻 Client
+
+    <img width="775" height="48" alt="image" src="https://github.com/user-attachments/assets/4ec9a4d4-cbf5-4efa-9d07-290bd99b462e" />
+---
+
 ## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="825" height="296" alt="image" src="https://github.com/user-attachments/assets/e1578b1d-24c4-46e9-b2b5-865e442b63ec" />
+
+  - 💻 Client
+
+    <img width="637" height="327" alt="image" src="https://github.com/user-attachments/assets/34c3b802-f9b2-44e2-8dfe-0936d1f0195d" />
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    <img width="1014" height="364" alt="image" src="https://github.com/user-attachments/assets/77ad730f-a9c8-4c1e-9515-9ad8dc46b0f2" />
+
+  - 💻 Client
+
+    <img width="1168" height="266" alt="image" src="https://github.com/user-attachments/assets/22946081-4447-44ca-b850-6393d218dd1f" />
+
 
 ## 3. 🟢 Design
