@@ -88,7 +88,7 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
 
-<img width="2816" height="1536" alt="screenshot" src="https://github.com/user-attachments/assets/64b5d0ea-ff93-42f9-a72f-61a310f6319c" />
+<img width="2816" height="636" alt="screenshot" src="https://github.com/user-attachments/assets/64b5d0ea-ff93-42f9-a72f-61a310f6319c" />
 
 ---
 > Como dicen los gitanos, el pecho pa las balas ~ Ismael 2025
@@ -98,6 +98,6 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours | 10 hours | 14 hours | 20 | No Data | **28 hours** |
+| 4 hours | 10 hours | 14 hours | 20 hours | No Data | **28 hours** |
 | 280€ | 500€| 490€ | 500€ | No Data | **1770€** |
 
