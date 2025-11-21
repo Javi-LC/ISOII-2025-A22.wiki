@@ -1,5 +1,5 @@
 # ⚙️ Steps done in `Iteration 3`
-> 🍕 By **Jesús Alises Rico**
+> 🔮 By **Jesús Alises Rico**
 - The following Functional Requirements were mapped to Use case 10 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550).
   - **FR.18**: Create, update, and delete library user accounts.
 
@@ -13,7 +13,6 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 5. 🟣 **Testing** phase - [Go to](#5--testing)
 ---
 ## 1. 🔴 Requirements
-> This phase includes the development of the following task on our visual paradigm file.
 
 - **Textual Analysis** of the requirements. Equal for 💻 Client and ☁️ Server
 
@@ -42,7 +41,6 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 ---
 ## 2. 🟡 Analysis
-> This phase includes the development of the following task on our visual paradigm file.
 
 - **Static View Class Diagram**
 
@@ -66,5 +64,33 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 
 ---
+## 3. 🟢 Design
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1602" height="623" alt="image" src="https://github.com/user-attachments/assets/ba56ae85-24b2-4cf2-a4d3-875f9ef0e118" />
+
+  - 💻 Client
+
+    <img width="1588" height="678" alt="image" src="https://github.com/user-attachments/assets/26b6a819-ebc9-497f-95c0-87a1bc5b7c85" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+    <img width="965" height="446" alt="image" src="https://github.com/user-attachments/assets/5455cd64-d4eb-4226-8889-c6124be35b6c" />
+
+  - 💻 Client
+
+    <img width="965" height="446" alt="image" src="https://github.com/user-attachments/assets/0807e21e-c3d5-45dc-8521-121858771582" />
+---
+## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+<img width="475" height="643" alt="image" src="https://github.com/user-attachments/assets/d1f735e2-35e2-4e75-8a7b-b3df19ddb61e" />
 
 
+---
