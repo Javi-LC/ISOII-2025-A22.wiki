@@ -88,16 +88,6 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
   - 💻 Client
 
     <img width="1115" height="623" alt="image" src="https://github.com/user-attachments/assets/bf25c4fb-c694-41a7-b1f0-9b6adef8cb73" />
----
-## 4. 🔵 Implementation
-
-Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
-
-- ☁️ Server
-  
-
-- 💻 Client
-
 
 ---
 
