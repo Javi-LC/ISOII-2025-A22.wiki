@@ -96,18 +96,30 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 - ☁️ Server
   
-  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/eb034f26-6267-4f84-92b5-cf2aebd27297" />
+  <img width="462" height="400" alt="image" src="https://github.com/user-attachments/assets/659271b7-b97e-4ab6-a929-1721e29fd154" />
 
 - 💻 Client
 
-  <img width="479" height="477" alt="image" src="https://github.com/user-attachments/assets/b90020a5-6c90-4102-a847-ac80be0bd855" />
+  <img width="462" height="400" alt="image" src="https://github.com/user-attachments/assets/bcf48c43-dcbf-4924-a758-16464a475842" />
 
 ---
+## 5. 🟣 Testing
+
+The following tests have been generated:
+
+- ☁️ Server
+
+  <img width="464" height="356" alt="image" src="https://github.com/user-attachments/assets/6ea8a9a3-5fdd-40bf-ad12-114b53af41c0" />
+
+- 💻 Client
+
+  <img width="437" height="358" alt="image" src="https://github.com/user-attachments/assets/ca95afba-5457-431c-bf0e-96b2a2233967" />
+
 
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours | 10 hours | 13 hours | 20 hours | No Data | **49 hours** |
-| 580€ | 500€ | 455€ | 500€ | No Data | **2035€** |
+| 6 hours | 10 hours | 13 hours | 20 hours | 16 hours | **65 hours** |
+| 580€ | 500€ | 455€ | 500€ | 160€ | **2195€** |
