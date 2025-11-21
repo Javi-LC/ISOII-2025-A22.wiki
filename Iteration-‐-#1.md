@@ -98,6 +98,6 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours | 10 hours | 14 hours | No Data | No Data | **28 hours** |
-| 280€ | 500€| 490€ | No Data | No Data | **1270€** |
+| 4 hours | 10 hours | 14 hours | 20 | No Data | **28 hours** |
+| 280€ | 500€| 490€ | 500€ | No Data | **1770€** |
 
