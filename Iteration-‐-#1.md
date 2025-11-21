@@ -91,6 +91,13 @@ Forwarding engineering has been applied to generate the initial source code and 
 <img width="2816" height="636" alt="screenshot" src="https://github.com/user-attachments/assets/64b5d0ea-ff93-42f9-a72f-61a310f6319c" />
 
 ---
+## 5. 🟣 Testing
+
+The following tests have been generated:
+
+![screenshot_test](https://github.com/user-attachments/assets/d9d49f63-a6d8-4f31-9ec1-1cb729a8f57c)
+
+---
 > Como dicen los gitanos, el pecho pa las balas ~ Ismael 2025
 ---
 # Imputation table
@@ -98,6 +105,6 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours | 10 hours | 14 hours | 20 hours | No Data | **28 hours** |
-| 280€ | 500€| 490€ | 500€ | No Data | **1770€** |
+| 4 hours | 10 hours | 14 hours | 20 hours | 14 | **62 hours** |
+| 280€ | 500€| 490€ | 500€ | 105€ | **1875€** |
 
