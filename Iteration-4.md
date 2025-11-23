@@ -7,11 +7,11 @@
 
 
 # 📚Index
-1. 🔴 Requirements phase - [Go to](url)
-2. 🟡 Analysis phase - [Go to](url)
-3. 🟢 Design phase - [Go to](url)
-4. 🔵 Implementation phase - [Go to](url)
-5. 🟣 Testing phase - [Go to](url)
+1. 🔴 Requirements phase - [Go to](#1--Requirements)
+2. 🟡 Analysis phase - [Go to](#2--Analysis)
+3. 🟢 Design phase - [Go to](#3--Design)
+4. 🔵 Implementation phase - [Go to](#4--Implementation)
+5. 🟣 Testing phase - [Go to](#5--Testing)
 
 
 ***
@@ -74,11 +74,31 @@
 
 
 ***
+## 4. 🔵 Implementation
+> Forwarding engineering has been applied to generate the initial source code and the program has been implemented:
+* ☁️ Server
+<img width="338" height="271" alt="Captura de pantalla 2025-11-23 022325" src="https://github.com/user-attachments/assets/42479530-7244-49ef-9942-26b69a217708" />
+
+* 💻 Client
+<img width="328" height="275" alt="Captura de pantalla 2025-11-23 021257" src="https://github.com/user-attachments/assets/76cf3b65-6311-4e78-a76a-c55da0c13b52" />
+
+***
+## 5. 🟣 Testing
+> The following tests have been generated:
+* ☁️ Server
+<img width="339" height="277" alt="Captura de pantalla 2025-11-23 022338" src="https://github.com/user-attachments/assets/437533f5-6752-4ef5-8a3c-74e6e54722ea" />
+
+* 💻 Client
+<img width="313" height="282" alt="Captura de pantalla 2025-11-23 021635" src="https://github.com/user-attachments/assets/f7234204-5d40-485d-810b-704cafff976d" />
+
+***
+
+
 ## Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress.
 
 | Requirements | Analysis     | Design       | Implementation | Testing      | Total        |
 |--------------|--------------|--------------|--------------  |--------------|--------------|
-| 4 hours      | 10 hours     | 14 hours     | 20             | No data      | 18 hours     |
-| 280€         | 500€         | 490€         | 500€           | No data      | 1270€        |
+| 4 hours      | 10 hours     | 14 hours     | 20 hours       | 16 hours     | 28 hours     |
+| 280€         | 500€         | 490€         | 500€           | 160€         | 1930€        |
 
