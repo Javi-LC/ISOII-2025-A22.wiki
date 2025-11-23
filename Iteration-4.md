@@ -79,6 +79,6 @@
 
 | Requirements | Analysis     | Design       | Implementation | Testing      | Total        |
 |--------------|--------------|--------------|--------------  |--------------|--------------|
-| 4 hours      | 10 hours     | 14 hours     | No data        | No data      | 18 hours     |
-| 280€         | 500€         | 490€         | No data        | No data      | 1270€        |
+| 4 hours      | 10 hours     | 14 hours     | 20             | No data      | 18 hours     |
+| 280€         | 500€         | 490€         | 500€           | No data      | 1270€        |
 
