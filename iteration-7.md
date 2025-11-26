@@ -1,7 +1,7 @@
 # ⚙️ Steps done in `Iteration 7`
 
 > 🥷🏼 By **Marcos Galán Rodríguez**
-- The following Functional Requirements were mapped to Use case 2 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550#1-for-students).
+- The following Functional Requirements were mapped to Use case 7 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550#1-for-students).
   - **FR.13**: Manage bibliographic resources and subscriptions for research projects
   - **FR.16**: Extended access to restricted resources funded by research projects.
 
