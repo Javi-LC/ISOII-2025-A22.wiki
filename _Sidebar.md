@@ -17,5 +17,4 @@
 - [Iteration 5](Iteration-5)
 - [Iteration 6](Iteration-6)
 - [Iteration 7](Iteration-7)
-- [Iteration 12](Iteration-12)
 ### 🧱 Construction Phase
