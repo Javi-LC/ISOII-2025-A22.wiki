@@ -193,7 +193,7 @@ This page documents the decisions made and tasks assigned during the team's sixt
 ### 1. Second Theoretical Work
 During the call we resolve some doubts about the problems that we have to resolve and talk about the pairs, the problems are going to be develop in [this repository](https://github.com/Aitor42/ISO2-2025-GrupoA2.2-Testing.git) and more precise information can be found in the wiki that we are going to develop in the future
 
-### Branching decision
+### 2. Branching decision
 After the email recived during this week talking about the branch desing we decided to maintain the actual desing. We decided that considering the time that will cost redoing the desing, creating the new branchs and assuring all the members understand the new desing, also the Alfa version date of release is this friday 21th so we don't want to reestructure another time the agenda and decided to continue the project as it is.
 
 **The next meeting will be hold the 26th of november at 17:00**
