@@ -190,10 +190,47 @@ This page documents the decisions made and tasks assigned during the team's sixt
 
 ## Key Points Discussed
 
-### Second Theoretical Work
+### 1. Second Theoretical Work
 During the call we resolve some doubts about the problems that we have to resolve and talk about the pairs, the problems are going to be develop in [this repository](https://github.com/Aitor42/ISO2-2025-GrupoA2.2-Testing.git) and more precise information can be found in the wiki that we are going to develop in the future
 
 ### Branching decision
 After the email recived during this week talking about the branch desing we decided to maintain the actual desing. We decided that considering the time that will cost redoing the desing, creating the new branchs and assuring all the members understand the new desing, also the Alfa version date of release is this friday 21th so we don't want to reestructure another time the agenda and decided to continue the project as it is.
 
 **The next meeting will be hold the 26th of november at 17:00**
+
+# Seventh Project Meeting
+
+[WeeklyMeeting-11-19-25.csv](https://github.com/user-attachments/files/23809246/Weekly.meeting.-.Informe.de.asistencia.11-26-25.csv)
+
+**Date:** 26/11/2025
+
+This page documents the decisions made and tasks assigned during the team's seventh meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Gonzalo López Rodríguez
+
+## Key Points Discussed
+
+### 1. Pull requests
+We accept all the pull requests, except for the component 7 because of an error of the creation of the pull request that is going to be resolved as soon as possible, when this is done Javier, as the leader, is going to do the merge from development to the main branch
+
+### 2. Elaboration phase
+We assing new UCs to be perform in the elaboration phase, related to the beta version of the project
+
+| Team Member              | Assigned Requirements |
+| ------------------------ | --------------------- |
+| Javier López Cabrera     | [UC 3](https://github.com/Javi-LC/ISOII-2025-A22/issues/35)                  |
+| Aitor Rufián Muñoz       | [UC 13](https://github.com/Javi-LC/ISOII-2025-A22/issues/40)                  |
+| Jesús Alises Rico        | [UC 4](https://github.com/Javi-LC/ISOII-2025-A22/issues/36)                 |
+| Rubén Calzado Chacón     | [UC 8](https://github.com/Javi-LC/ISOII-2025-A22/issues/38)                 |
+| Sardor Kurbonmurodov     | [UC 6](https://github.com/Javi-LC/ISOII-2025-A22/issues/37)                 |
+| Gonzalo López Rodríguez  | [UC 5](https://github.com/Javi-LC/ISOII-2025-A22/issues/39)                 |
+| Marcos Galán Rodríguez   | [UC 15](https://github.com/Javi-LC/ISOII-2025-A22/issues/41)                  |
+
+
+**The next meeting will be hold the 3th of december at 17:00**
