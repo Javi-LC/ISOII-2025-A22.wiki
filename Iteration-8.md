@@ -1,6 +1,6 @@
 # ⚙️ Steps done in `Iteration 8`
 > 🍕 By **Javier López Cabrera**
-- The following Functional Requirements were mapped to Use case 1 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550).
+- The following Functional Requirements were mapped to Use case 3 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550).
   - **FR.6**: Request the acquisition of bibliographic materials, both general and course-specific.
 
 This use case will be used in both 💻 Client and ☁️ Server Applications.
