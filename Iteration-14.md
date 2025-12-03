@@ -67,19 +67,31 @@
 - **Dynamic View Communication Diagram**
 >To avoid having to make duplicate diagrams where only one class changes, such as reading club or study group in the following diagrams in entity classes or wherever necessary, messages, descriptions, etc., '/' will be used to denote that it refers to both functional requirements.
 
-  - ☁️ Server
+   - ☁️ Server
 
     
       <img width="910" height="375" alt="image" src="https://github.com/user-attachments/assets/b2705af2-3ea0-40fc-b439-a05e57829567" />
 
 
-  - 💻 Client
-
-    
+   - 💻 Client
+      
+      <img width="910" height="375" alt="image" src="https://github.com/user-attachments/assets/a99b71bf-5afa-41cc-898a-7c2f70276ef8" />
+ 
 
 ***
 ## 3. 🟢 Design
 
+- **Class Diagram**
+
+   - 💻 Client
+
+      <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/eee0b8b7-3405-4191-b6c9-12d403c31dc4" />
+
+   - ☁️ Server
+
+      <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/40938b8b-13fa-4b92-a9c0-dc6deefda198" />
+
+- **Communication Diagram**
 
 ***
 ## 4. 🔵 Implementation
