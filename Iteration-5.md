@@ -118,7 +118,7 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 - 💻 Client
 
-<img width="236" height="203" alt="Снимок экрана 2025-12-03 в 22 30 40" src="https://github.com/user-attachments/assets/c5bd73d7-06e3-4796-8c8a-3e9942b619c1" />
+
 
 ---
 
@@ -132,7 +132,7 @@ The following tests have been generated:
 
 - 💻 Client
 
-  <img width="437" height="358" alt="image" src="https://github.com/user-attachments/assets/ca95afba-5457-431c-bf0e-96b2a2233967" />
+<img width="236" height="203" alt="Снимок экрана 2025-12-03 в 22 30 40" src="https://github.com/user-attachments/assets/6c6ab238-8fc6-4edf-87aa-6f798eb13d9a" />
 
 ---
 
