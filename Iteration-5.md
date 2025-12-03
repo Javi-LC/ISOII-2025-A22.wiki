@@ -108,6 +108,34 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 ---
 
+## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+- ☁️ Server
+  
+<img width="240" height="264" alt="Снимок экрана 2025-12-03 в 22 29 07" src="https://github.com/user-attachments/assets/fd6f023b-e385-472e-b2bd-97cb8ed2c1fa" />
+
+- 💻 Client
+
+<img width="236" height="203" alt="Снимок экрана 2025-12-03 в 22 30 40" src="https://github.com/user-attachments/assets/c5bd73d7-06e3-4796-8c8a-3e9942b619c1" />
+
+---
+
+## 5. 🟣 Testing
+
+The following tests have been generated:
+
+- ☁️ Server
+
+
+
+- 💻 Client
+
+  <img width="437" height="358" alt="image" src="https://github.com/user-attachments/assets/ca95afba-5457-431c-bf0e-96b2a2233967" />
+
+---
+
 ## 📊 Imputation Table
 
 | Phase           | Hours | Cost (€) |
