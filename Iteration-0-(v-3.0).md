@@ -137,7 +137,7 @@ The project will be divided in the 4 phases seen in UDP:
 
 <img width="1920" height="384" alt="RADIT" src="https://github.com/user-attachments/assets/e9221445-ea17-4dd4-959e-bc23324ddf7a" />
 
-| Component   | 8    | 8    | 10    | 11    | 12   | 13   | 14    | 15    | 16   |
+| Component   | 8    | 9    | 10    | 11    | 12   | 13   | 14    | 15    | 16   |
 |-------------|------|------|------|------|------|------|------|------|------|
 | Total Hours |  60  | 62   | 64   | 56   | 62   | 64   | 56   | 56   | 58   |
 | Total Price | 1970 | 2140 | 1660 | 1970 | 2050 | 2200 | 1810 | 1910 | 1770 |
