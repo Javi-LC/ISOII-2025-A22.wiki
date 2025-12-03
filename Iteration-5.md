@@ -114,11 +114,11 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 - ☁️ Server
   
-<img width="240" height="264" alt="Снимок экрана 2025-12-03 в 22 29 07" src="https://github.com/user-attachments/assets/fd6f023b-e385-472e-b2bd-97cb8ed2c1fa" />
+
 
 - 💻 Client
 
-
+<img width="240" height="264" alt="Снимок экрана 2025-12-03 в 22 29 07" src="https://github.com/user-attachments/assets/fd6f023b-e385-472e-b2bd-97cb8ed2c1fa" />
 
 ---
 
@@ -138,14 +138,14 @@ The following tests have been generated:
 
 ## 📊 Imputation Table
 
-| Phase           | Hours | Cost (€) |
+| Phase            | Hours  | Cost (€)  |
 |------------------|--------|-----------|
-| Requirements     | 4 hrs  | €280      |
-| Analysis         | 10 hrs | €500      |
-| Design           | 14 hrs | €490      |
-| Implementation   | ⏳ TBD | –         |
-| Testing          | ⏳ TBD | –         |
-| **Total So Far** | **28** hrs | **€1270** |
+| Requirements     | 8 hrs  | €560      |
+| Analysis         | 12 hrs | €600      |
+| Design           | 16 hrs | €560      |
+| Implementation   | 16 hrs | €560      |
+| Testing          | 16 hrs | €112         |
+| **Total So Far** | **68** hrs | **€2392** |
 
 ---
 
