@@ -21,7 +21,7 @@
 ### 🧱 Construction Phase
 - [Iteration 14](Iteration-14)
 ### 🔧 Testing Exercises
-- [Repository CommandLine](https://github.com/[Javi-LC/ISO2-2025-GrupoA2.2-Testing-CommandLine](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-CommandLine))
-- [Repository 1](https://github.com/[Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe1](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe1))
-- [Repository 2](https://github.com/[Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe2](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe2))
-- [Repository 3](https://github.com/[Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe3](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe3))
+- [Repository CommandLine](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-CommandLine)
+- [Repository 1](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe1)
+- [Repository 2](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe2)
+- [Repository 3](https://github.com/Javi-LC/ISO2-2025-GrupoA2.2-Testing-Exe3)
