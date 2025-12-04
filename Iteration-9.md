@@ -137,7 +137,7 @@ The following tests have been generated:
 
 | Phase            | Hours  | Cost (€)  |
 |------------------|--------|-----------|
-| Requirements     |  hrs | €      |
+| Requirements     | 4 hrs  | € 280     |
 | Analysis         |  hrs | €      |
 | Design           |  hrs | €      |
 | Implementation   |  hrs | €      |
