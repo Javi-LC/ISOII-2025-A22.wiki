@@ -36,3 +36,22 @@
 
 
 ***
+
+## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+* **Static View Class Diagram**
+  * ☁️ Server
+<img width="936" height="141" alt="imagen" src="https://github.com/user-attachments/assets/c7db58e5-01f8-4445-9458-7bfabc39cd9b" />
+
+  * 💻 Client
+<img width="979" height="148" alt="imagen" src="https://github.com/user-attachments/assets/2f997468-93a8-4c4a-9714-ebf074fc71a1" />
+
+* **Dynamic View Communication Diagram**
+  * ☁️ Server
+<img width="1282" height="295" alt="imagen" src="https://github.com/user-attachments/assets/ee593e91-c3bb-4a83-a275-8a57b02140ec" />
+
+  * 💻 Client
+<img width="1154" height="278" alt="imagen" src="https://github.com/user-attachments/assets/4b4756f8-1af1-45f6-a71d-cf51a24a187d" />
+
+
+***
