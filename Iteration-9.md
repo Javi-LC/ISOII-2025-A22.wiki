@@ -22,10 +22,10 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 > Common for both Client and Server
 
-
+<img width="705" height="304" alt="Снимок экрана 2025-12-04 в 01 46 39" src="https://github.com/user-attachments/assets/62be18ff-114b-44ed-9925-4de47fd62b80" />
 
 - Textual requirement analysis completed.
-- User stories derived for each use case (Loan / Return / Reservation / Renewal)
+- User stories derived for use case (recommended reading lists for courses)
 
 ---
 
@@ -33,21 +33,21 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 - ☁️ Server  
 
-
+<img width="824" height="355" alt="Снимок экрана 2025-12-04 в 01 32 25" src="https://github.com/user-attachments/assets/8859b3a1-77f8-4ed4-a5b6-862471f279a4" />
 
 - 💻 Client 
 
-
+<img width="662" height="347" alt="Снимок экрана 2025-12-04 в 01 25 19" src="https://github.com/user-attachments/assets/1a5e4199-6e52-41e4-8ada-cf030e022c04" />
 
 - **Basic Workflow**
 
   - ☁️ Server
 
-
+<img width="779" height="116" alt="Снимок экрана 2025-12-04 в 01 31 45" src="https://github.com/user-attachments/assets/a4b984cb-92b8-4c2b-b0e5-df2c95df0b9f" />
 
   - 💻 Client
 
-
+<img width="769" height="114" alt="Снимок экрана 2025-12-04 в 01 22 21" src="https://github.com/user-attachments/assets/81d9ad33-588e-4bb7-91f9-58dbc3270c80" />
 
 ---
 
