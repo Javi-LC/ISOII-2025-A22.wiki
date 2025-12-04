@@ -63,6 +63,38 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
        4.The Server generates and sends the response back to the client.
 
+***
+
+## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="870" height="272" alt="image" src="https://github.com/user-attachments/assets/cb363863-deae-4f36-b02f-f5df65bee1e8" />
+
+    
+  - 💻 Client
+  
+    <img width="827" height="361" alt="image" src="https://github.com/user-attachments/assets/ca55e110-15f8-4799-9460-bfb23c665125" />
+
+
+- **Dynamic View Communication Diagram**
+>To avoid having to make duplicate diagrams where only one class changes, such as reading club or study group in the following diagrams in entity classes or wherever necessary, messages, descriptions, etc., '/' will be used to denote that it refers to both functional requirements.
+
+   - ☁️ Server
+
+    
+      <img width="899" height="250" alt="image" src="https://github.com/user-attachments/assets/e4b2a9bf-a81a-471b-ace6-689623d409ea" />
+
+
+   - 💻 Client
+      
+      <img width="953" height="228" alt="image" src="https://github.com/user-attachments/assets/30f3e528-ebda-4f4a-bc98-78af199d9734" />
+ 
+
+***
     
 ---
 # Imputation table
@@ -70,5 +102,5 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours |  hours |  hours |  hours |  hours | ** hours** |
+| 6 hours | 8 hours |  hours |  hours |  hours | ** hours** |
 | 580€ | € | € | € | € | **580€** |
