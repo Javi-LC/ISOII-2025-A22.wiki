@@ -39,11 +39,29 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 - **Basic Workflow**
 
-  - ☁️ Server
-    
-    
+  -💻 Client
 
-  - 💻 Client
+       1. The User initiates an action (Book Space or Request Resource/Report).
+
+       2.The application collects the request details (date, resource, type of space, etc.).
+
+       3.The application sends the request to the server.
+
+       4.The application receives the response (confirmation, denial, or the report content) and displays it to the user.
+
+  -☁️ Server
+
+       1.The Server receives the request from the client.
+
+       2.It validates the user's token and permissions.
+
+       3.If the user has permission, it queries the DBSM to:
+
+         -Process and confirm the space reservation (FR.8).
+
+         -Gather data to generate the report or process the resource loan (FR.9).
+
+       4.The Server generates and sends the response back to the client.
 
     
 ---
@@ -52,5 +70,5 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-|  hours |  hours |  hours |  hours |  hours | ** hours** |
-| € | € | € | € | € | **€** |
+| 6 hours |  hours |  hours |  hours |  hours | ** hours** |
+| 580€ | € | € | € | € | **580€** |
