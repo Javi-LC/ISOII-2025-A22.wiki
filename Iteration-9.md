@@ -57,11 +57,11 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 - ☁️ Server  
 
-
+<img width="827" height="669" alt="Снимок экрана 2025-12-04 в 23 35 18" src="https://github.com/user-attachments/assets/6bdfcd97-6413-40ba-ae30-af2aa3e76ce5" />
 
 - 💻 Client  
 
-
+<img width="761" height="475" alt="Снимок экрана 2025-12-04 в 23 45 26" src="https://github.com/user-attachments/assets/452700d9-157a-4835-9054-df327915aca3" />
 
 ---
 
@@ -69,11 +69,11 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 - ☁️ Server  
 
-
+<img width="1144" height="242" alt="Снимок экрана 2025-12-05 в 00 17 39" src="https://github.com/user-attachments/assets/0c8e5765-acf5-4dd1-8c4d-86ccd6b613cf" />
 
 - 💻 Client  
 
-
+<img width="1175" height="205" alt="Снимок экрана 2025-12-05 в 00 29 52" src="https://github.com/user-attachments/assets/72e7c07b-abd3-4c99-8c37-dbc3fef6c814" />
 
 ---
 
@@ -138,8 +138,8 @@ The following tests have been generated:
 | Phase            | Hours  | Cost (€)  |
 |------------------|--------|-----------|
 | Requirements     | 4 hrs  | € 280     |
-| Analysis         |  hrs | €      |
+| Analysis         | 8 hrs  | € 560     |
 | Design           |  hrs | €      |
 | Implementation   |  hrs | €      |
 | Testing          |  hrs | €      |
-| **Total So Far** | **** hrs | **€** |
+| **Total So Far** | **12** hrs | **€840** |
