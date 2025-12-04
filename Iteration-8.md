@@ -43,6 +43,36 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
 ---
 ## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    
+   <img width="640" height="333" alt="image" src="https://github.com/user-attachments/assets/02bebfc4-7c91-4b0c-b467-ddba5b52f742" />
+
+
+  - 💻 Client
+
+    
+    <img width="728" height="173" alt="image" src="https://github.com/user-attachments/assets/2653886d-4c35-4ae8-967f-6f28768efa49" />
+
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    
+   <img width="774" height="423" alt="image" src="https://github.com/user-attachments/assets/38b5e608-04e4-40d2-8cd2-4f5aa8960e58" />
+
+
+  - 💻 Client
+
+    
+   <img width="674" height="233" alt="image" src="https://github.com/user-attachments/assets/fd7d6051-56ff-4928-9592-d04e075bb0e8" />
+
+
 ---
 ## 3. 🟢 Design
 ---
