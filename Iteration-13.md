@@ -5,6 +5,8 @@
 
 This use case will be used in both 💻 Client and ☁️ Server Applications.
 
+**In this component I reuse functions from the component 1 (Resource, ControlPermision and LibraryAPIEndPoint) and Component 11 (UI_LibraryStaff)**
+
 # 📚 Index
 1. 🔴 **Requirements** phase - [Go to](#1--requirements)
 1. 🟡 **Analysis** phase - [Go to](#2--analysis)
@@ -41,10 +43,33 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="1220" height="136" alt="image" src="https://github.com/user-attachments/assets/722cfeda-5ad5-44a1-996d-26c87876eccb" />
 ---
+## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="542" height="294" alt="image" src="https://github.com/user-attachments/assets/0bf6dbcd-f6fe-482b-8483-f019603e36e9" />
+
+  - 💻 Client
+
+    <img width="620" height="121" alt="image" src="https://github.com/user-attachments/assets/2aa6b4cb-b62d-4f6c-8c97-37869fc06f87" />
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    <img width="538" height="327" alt="image" src="https://github.com/user-attachments/assets/7f36038f-7bf6-43b3-8662-80c59eda0cfa" />
+
+  - 💻 Client
+
+    <img width="619" height="146" alt="image" src="https://github.com/user-attachments/assets/e1772076-d5b8-4ecb-9234-14f243ac9a9c" />
+---
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours |  hours |  hours |  hours |  hours | **6 hours** |
-| 580€ | € | € | € | € | **580€** |
+| 6 hours |  12 hours |  hours |  hours |  hours | **18 hours** |
+| 580€ | 600€ | € | € | € | **1180€** |
