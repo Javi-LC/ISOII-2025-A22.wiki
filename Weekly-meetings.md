@@ -234,3 +234,39 @@ We assing new UCs to be perform in the elaboration phase, related to the beta ve
 
 
 **The next meeting will be hold the 3th of december at 17:00**
+
+# Eight & Ninth Project Meeting
+
+[WeeklyMeeting-12-3-25.csv](https://github.com/user-attachments/files/23969299/Weekly.meeting.-.Informe.de.asistencia.12-03-25.csv)
+
+[WeeklyMeeting-12-4-25.csv](https://github.com/user-attachments/files/23969319/Weekly.meeting.-.Informe.de.asistencia.12-04-25.csv)
+
+**Date:** 3/12/2025 & 4/12/2025
+
+This page documents the decisions made and tasks assigned during the team's eight & ninth meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Sardor Kurbonmurodov
+* Gonzalo López Rodríguez
+* Marcos Galán Rodríguez
+
+## Key Points Discussed
+
+### 1. Key changes in the agenda
+After the class of the 4th we decided to redesign the agenda to reflect the working hours for each day and having a fixed day for each part of each component
+
+### 2. Iteration 0 v4.0
+To do the previusly commented plus anothers minor changes we decided to do another version of the iteration 0 ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/45))
+
+### 3. Creation and modification of adicional wikis
+Also from the teacher corrections we decided to do a history page ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/46)) and a component version ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/47)) page, also the software quality is going to be updated to the v1.2 ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/48)) and the wiki pages that have old versions are going to be updated to contain the links to them ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/49))
+
+### 4. Reuse of old components utilities
+From now on in the beta versions the components are going to reuse some of the objects or interfaces of the components that we done in the alfa version giving to the project more cooperation within his components
+
+**The next meeting is going to be hold the 10/12/2025 at 17:00**
