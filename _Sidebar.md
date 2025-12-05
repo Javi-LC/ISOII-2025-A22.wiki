@@ -4,6 +4,7 @@
 - [🗫|Weekly meetings](weekly-meetings)
 - [🔀|Branch Design](branch-design)
 - [↩️|Old Versions](old-versions)
+- [📈|Component Versions](Component-Versions)
 - [💯|Software Quality](software-quality)
 
 ## Iterations
