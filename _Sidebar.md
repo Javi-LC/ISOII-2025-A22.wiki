@@ -1,11 +1,12 @@
 # Index
 
-- [🏠|Home Page](Home)  
-- [🗫|Weekly meetings](weekly-meetings)
-- [🔀|Branch Design](branch-design)
-- [↩️|Old Versions](old-versions)
-- [📈|Component Versions](Component-Versions)
-- [💯|Software Quality](software-quality)
+- [🏠| Home Page](Home)  
+- [📜| Tales of the Repository](📜%7C-Tales-of-the-Repository)
+- [🎙️| Weekly meetings](weekly-meetings)
+- [🔀| Branch Design](branch-design)
+- [↩️| Old Versions](old-versions)
+- [📈| Component Versions](Component-Versions)
+- [💯| Software Quality](software-quality)
 
 ## Iterations
 ### 🧠 Inception Phase
