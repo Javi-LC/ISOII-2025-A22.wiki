@@ -1,5 +1,3 @@
-# 📜 | Tales of the Repository
-
 Below is a detailed timeline of key events, milestones, and decisions that have shaped the **ISOII-2025-A22** project.
 
 ---
