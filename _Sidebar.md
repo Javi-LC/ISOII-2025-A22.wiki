@@ -6,7 +6,7 @@
 - [🔀| Branch Design](branch-design)
 - [↩️| Old Versions](old-versions)
 - [📈| Component Versions](Component-Versions)
-- [💯| Software Quality](Software Quality)
+- [💯| Software Quality](software-quality)
 
 ## Iterations
 ### 🧠 Inception Phase
