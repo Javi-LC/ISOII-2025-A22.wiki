@@ -135,7 +135,7 @@ The project will be divided in the 4 phases seen in UDP:
 
 * Agenda agreed: [RADIT.xlsx](https://github.com/user-attachments/files/23904646/RADIT.xlsx)
 
-<img width="1920" height="384" alt="RADIT" src="https://github.com/user-attachments/assets/e9221445-ea17-4dd4-959e-bc23324ddf7a" />
+<img width="2560" height="384" alt="diagrama_RADIT (1)" src="https://github.com/user-attachments/assets/ce814389-8bb9-4ee8-b387-f8b76c4613ee" />
 
 | Component   | 8    | 9    | 10    | 11    | 12   | 13   | 14    | 15    | 16   |
 |-------------|------|------|------|------|------|------|------|------|------|
