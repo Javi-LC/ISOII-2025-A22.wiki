@@ -31,4 +31,4 @@ The first version can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/
 
 After one of the classes in which the teacher analyses the repositories and comments on the things he likes and dislikes, we realised that in our case we had not taken into account important branches such as the fix branch. Moreover, we took the opportunity to reflect on the standardisation of commits and the use of branches.
 
-The older version of the wiki can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Branch-Design/c6bf9c6)
+The older version of the wiki can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Branch-Design/c6bf9c66b6cbb278ad335b1f052236b15805c805)
