@@ -66,10 +66,33 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="619" height="146" alt="image" src="https://github.com/user-attachments/assets/e1772076-d5b8-4ecb-9234-14f243ac9a9c" />
 ---
+## 3. 🟢 Design
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1375" height="366" alt="image" src="https://github.com/user-attachments/assets/f5196421-6ddc-42a7-8621-5cdb0d68cb82" />
+
+  - 💻 Client
+
+    <img width="1333" height="271" alt="image" src="https://github.com/user-attachments/assets/17b591fa-362c-436e-a42e-4b42da6cb963" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+    <img width="880" height="663" alt="image" src="https://github.com/user-attachments/assets/5be9deae-6183-458b-96db-7ce5c5218aec" />
+
+  - 💻 Client
+
+    <img width="1003" height="593" alt="image" src="https://github.com/user-attachments/assets/9b8b9f66-8e46-42ae-be7f-4361ccca93f4" />
+---
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours |  12 hours |  hours |  hours |  hours | **18 hours** |
-| 580€ | 600€ | € | € | € | **1180€** |
+| 6 hours |  12 hours | 18 hours |  hours |  hours | **36 hours** |
+| 580€ | 600€ | 630€ | € | € | **1810€** |
