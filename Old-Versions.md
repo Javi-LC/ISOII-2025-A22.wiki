@@ -19,4 +19,16 @@ This page focuses on the record of all the modifications of the project wiki.
 
 ---
 
-## 🔄 Component History
+## 🔄 Branching Design
+
+### Version 1 -> Version 2
+
+After one of our weekly meetings, we reviewed the branching design and realised that the name we were giving it did not match the one reflected in the branches. We therefore reached a consensus on the new definitive version of the branching design and assigned this new version to it.
+
+The first version can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Branch-Design/9f0fe7c)
+
+### Version 2 -> Version 3
+
+After one of the classes in which the teacher analyses the repositories and comments on the things he likes and dislikes, we realised that in our case we had not taken into account important branches such as the fix branch. Moreover, we took the opportunity to reflect on the standardisation of commits and the use of branches.
+
+The older version of the wiki can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Branch-Design/c6bf9c6)
