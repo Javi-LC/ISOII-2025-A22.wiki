@@ -267,6 +267,6 @@ To do the previusly commented plus anothers minor changes we decided to do anoth
 Also from the teacher corrections we decided to do a history page ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/46)) and a component version ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/47)) page, also the software quality is going to be updated to the v1.2 ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/48)) and the wiki pages that have old versions are going to be updated to contain the links to them ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/49))
 
 ### 4. Reuse of old components utilities
-From now on in the beta versions the components are going to reuse some of the objects or interfaces of the components that we done in the alfa version giving to the project more cooperation within his components
+From now on in the beta versions the components are going to reuse some of the objects or interfaces of the components that we done in the alfa version giving to the project more cooperation between his components
 
 **The next meeting is going to be hold the 10/12/2025 at 17:00**
