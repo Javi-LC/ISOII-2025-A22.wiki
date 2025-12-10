@@ -7,6 +7,7 @@
 - [↩️| Old Versions](old-versions)
 - [📈| Component Versions](Component-Versions)
 - [💯| Software Quality](software-quality-v1.2)
+- [✨| Autoevaluation](✨%7C-Autoevaluation)
 
 ## Iterations
 ### 🧠 Inception Phase
