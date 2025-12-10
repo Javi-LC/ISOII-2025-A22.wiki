@@ -62,7 +62,7 @@
 <img width="1261" height="369" alt="imagen" src="https://github.com/user-attachments/assets/ef94e880-6a66-4f47-9a9b-0006e83054b3" />
 
   * 💻 Client
-<img width="1130" height="473" alt="imagen" src="https://github.com/user-attachments/assets/dc195700-a555-49ce-b0b0-9672c4ac1573" />
+<img width="1128" height="460" alt="imagen" src="https://github.com/user-attachments/assets/bcdd9084-4679-4933-bfd0-326a2535b0cb" />
 
 * **Dynamic View Sequence Diagram**
   * ☁️ Server
