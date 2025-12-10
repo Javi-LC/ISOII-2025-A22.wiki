@@ -59,10 +59,10 @@
 > This phase includes the development of the following task on our visual paradigm file.
 * **Static View Design Class Diagram**
   * ☁️ Server
-<img width="1266" height="350" alt="imagen" src="https://github.com/user-attachments/assets/f84aa0c6-ab83-46e1-ba9e-8d8f09b06c1e" />
+<img width="1261" height="369" alt="imagen" src="https://github.com/user-attachments/assets/ef94e880-6a66-4f47-9a9b-0006e83054b3" />
 
   * 💻 Client
-<img width="1129" height="491" alt="imagen" src="https://github.com/user-attachments/assets/0cedd47d-9910-42cf-8552-267cbcd2e36a" />
+<img width="1130" height="473" alt="imagen" src="https://github.com/user-attachments/assets/dc195700-a555-49ce-b0b0-9672c4ac1573" />
 
 * **Dynamic View Sequence Diagram**
   * ☁️ Server
