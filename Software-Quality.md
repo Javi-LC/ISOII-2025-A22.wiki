@@ -3,6 +3,10 @@ Software Process Quality focuses on defining, measuring, controlling, and contin
 
 Our development follows an **iterative, agile-inspired lifecycle** with **weekly meetings**, **branching standards**, **per-iteration documentation**, and **traceability of changes**. This wiki evaluates the **process quality** through **four key aspects**: **Capability**, **Maturity**, **Assessment**, and **Improvement**.
 
+### 📉 Project Implications: Agile Lifecycle & Reference Models
+* **Quality vs. Overhead:** Adopting structured models (CMMI/ISO) ensures **predictability** and reduces risk, but increases the **management overhead** (time spent on documentation vs. coding).
+* **Iterative Approach:** Reduces the risk of "big bang" failures at the end of the project but requires **constant stakeholder engagement** and strict time-boxing to avoid scope creep.
+
 ---
 # Capability
 
@@ -15,12 +19,18 @@ All processes are performed and produce expected outcomes:
 - Each team member delivers a **complete iteration** with diagrams, code, and testing evidence.
 - **Weekly meetings** ensure alignment and task completion.
 
+> **🔍 Implication:** Defining strict deliverables per iteration ensures **traceability** (Quality), but creates a rigid schedule that reduces flexibility if unforeseen technical challenges arise (Schedule Risk).
+
 ### Process Management (Level 2)
 
 Work products are controlled and monitored:
 - **Branching model** (`main`, `dev`, `component_N`, `fix`) enforced via **GitHub Pull Requests**.
 - **Code reviews** required before merging (minimum 1 approval).
 - **Time tracking per iteration** documented in the wiki (e.g., "4h modeling, 6h coding").
+
+> **🔍 Implication:**
+> * **Code Reviews:** Drastically improve **maintainability** and knowledge sharing, but introduce a **bottleneck** in the development flow, potentially delaying feature integration.
+> * **Time Tracking:** Adds administrative effort but provides essential data for **estimation accuracy** in future sprints.
 
 ### Process Definition
 
@@ -62,6 +72,11 @@ Processes support project goals:
 
 **Current status**: **80% of processes at Level 2** → **Maturity Level 2 achieved**
 
+### 📉 Project Implications: Maturity Goal
+Targeting **Level 2** implies a shift from "hero-based" success (individual effort) to **process-based** success.
+* **Cost:** Initial investment in setting up policies and templates is high.
+* **Benefit:** Reduces the **"Bus Factor"** risk; if a team member leaves, the process ensures the project continues without chaos.
+
 ---
 
 # Portability
@@ -73,6 +88,10 @@ Portability ensures the software operates across different environments with min
 Code is structured for cross-platform compatibility:
 - **Java-based backend** (Spring Boot) runs on any JVM.
 - **Frontend** uses **JavaFX**, compatible with Windows, macOS, Linux.
+
+> **🔍 Implication:**
+> * **Java Ecosystem:** Ensures extremely high **portability** (write once, run anywhere), reducing the cost of adapting to different OSs.
+> * **Trade-off:** Requires the user to have the **JRE installed** (or bundling it), which increases the **installer size** compared to native compiled languages.
 
 ### Installability
 
@@ -88,6 +107,10 @@ Modular design enables component substitution:
 - **UI components** decoupled from logic → future migration to web possible.
 - **Maven modules** allow independent updates.
 
+> **🔍 Implication:**
+> * **JPA Abstraction:** Decoupling the DB allows for switching vendors with minimal code changes (**Future-proofing**), but introduces a slight **performance overhead** compared to raw SQL queries.
+> * **Modularity:** Increases initial **architectural complexity** but significantly reduces **maintenance costs** (Technical Debt) in the long run.
+> * **Strategic Decision:** We prioritized **Maintainability (ISO 25010)**, accepting higher initial setup time and slight performance overhead to drastically reduce future human maintenance effort.
 ---
 
 # Security
@@ -101,12 +124,18 @@ Sensitive data is protected:
 - **Database connections** use encrypted protocols (if configured).
 - **Local development** uses in-memory H2 with restricted access.
 
+> **🔍 Implication:**
+> * **BCrypt Hashing:** While mathematically secure, hashing is a CPU-intensive operation. This impacts **login performance** slightly (latency) in exchange for securing user data against rainbow table attacks.
+
 ### Integrity
 
 Data consistency is maintained:
 - **Input validation** in all forms (regex, bounds checking).
 - **Transactions** managed via Spring `@Transactional`.
 - **Immutable entities** where appropriate.
+
+> **🔍 Implication:**
+> * **Strict Validation:** Prevents data corruption and injection attacks (SQLi), but requires maintaining complex validation logic which can lead to **usability friction** if too restrictive for the user.
 
 ### Authenticity & Non-Repudiation
 
@@ -115,13 +144,16 @@ User actions are traceable:
 - **Audit log** in database: `user_id`, `action`, `timestamp`.
 - **Session management** via secure tokens (planned for future iterations).
 
+> **🔍 Implication:**
+> * **Audit Logging:** Critical for security forensics and accountability. However, it increases **storage requirements** and database write operations (I/O), impacting scalability if not managed (e.g., log rotation).
+
 ---
 
 ## References
 
-- ISO 33000:2015 – Process Assessment  
-- CMMI for Development v1.3  
-- ISO/IEC 25010:2011 – System and Software Quality Models  
+- ISO 33000:2015 – Process Assessment  
+- CMMI for Development v1.3  
+- ISO/IEC 25010:2011 – System and Software Quality Models  
 - Course Slides: **T.03.01** (Product Quality), **T.03.02** (Process Quality)
 
 ---
