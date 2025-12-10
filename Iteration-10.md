@@ -77,7 +77,7 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
     
   - 💻 Client
   
-    <img width="827" height="361" alt="image" src="https://github.com/user-attachments/assets/ca55e110-15f8-4799-9460-bfb23c665125" />
+    <img width="950" height="167" alt="image" src="https://github.com/user-attachments/assets/783d0625-34dd-4a41-a983-c44909b31c1b" />
 
 
 - **Dynamic View Communication Diagram**
@@ -103,23 +103,23 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
   - ☁️ Server
 
-    <img width="1444" height="456" alt="image" src="https://github.com/user-attachments/assets/15e354ff-b2fa-4e0a-880d-cf3905cb4b92" />
+    <img width="1450" height="421" alt="image" src="https://github.com/user-attachments/assets/a6ff6331-7e8d-4979-9941-6ee3e192ec88" />
 
 
   - 💻 Client
 
-    <img width="1656" height="477" alt="image" src="https://github.com/user-attachments/assets/f83a43fb-d380-4165-9e0c-23382d67eff1" />
+    <img width="1417" height="456" alt="image" src="https://github.com/user-attachments/assets/56666dba-6268-4950-9a60-e683bd98f892" />
 
 - **Dynamic View Sequence Diagram**
 
   - ☁️ Server
  
-    <img width="1436" height="580" alt="image" src="https://github.com/user-attachments/assets/8c8c6de7-0562-4aba-b2ee-e4fee5ca0480" />
+    <img width="1151" height="566" alt="image" src="https://github.com/user-attachments/assets/116f985f-577e-4961-baa3-49def4dfa49f" />
 
 
   - 💻 Client
 
-    <img width="1349" height="560" alt="image" src="https://github.com/user-attachments/assets/ea5cf574-0700-46ca-80f0-f205ab362544" />
+    <img width="1151" height="566" alt="image" src="https://github.com/user-attachments/assets/de4743f8-aa2e-4c7d-9800-020ed25f74a6" />
 ---
 ## 4. 🔵 Implementation
 ---
