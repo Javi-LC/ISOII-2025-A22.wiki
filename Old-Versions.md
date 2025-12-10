@@ -32,3 +32,15 @@ The first version can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/
 After one of the classes in which the teacher analyses the repositories and comments on the things he likes and dislikes, we realised that in our case we had not taken into account important branches such as the fix branch. Moreover, we took the opportunity to reflect on the standardisation of commits and the use of branches.
 
 The older version of the wiki can be found [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Branch-Design/c6bf9c66b6cbb278ad335b1f052236b15805c805)
+
+---
+
+## 🔄 Software Quality
+
+### Version 1.0 -> Version 1.2 
+We identified that while our quality decisions were documented, the **reasoning and consequences** (implications) were missing. We updated the page to explicitly analyze the trade-offs of our decisions.
+
+* **Added:** "Project Implications" blocks for Capability, Maturity, Portability, and Security sections.
+* **Key Update:** Explicit justification for architectural decisions (e.g., JPA, Modularity), explaining how we prioritized **Maintainability** and **Future-proofing** over initial speed or raw performance.
+
+The first version can be find [here](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Software-Quality/8f700b02ec353c86b3c6bcbe8c7626733e55b294)
