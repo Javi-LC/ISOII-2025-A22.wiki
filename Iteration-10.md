@@ -95,6 +95,36 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
  
 
 ***
+---
+## 3. 🟢 Design
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1444" height="456" alt="image" src="https://github.com/user-attachments/assets/15e354ff-b2fa-4e0a-880d-cf3905cb4b92" />
+
+
+  - 💻 Client
+
+    <img width="1656" height="477" alt="image" src="https://github.com/user-attachments/assets/f83a43fb-d380-4165-9e0c-23382d67eff1" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+ 
+    <img width="1436" height="580" alt="image" src="https://github.com/user-attachments/assets/8c8c6de7-0562-4aba-b2ee-e4fee5ca0480" />
+
+
+  - 💻 Client
+
+    <img width="1349" height="560" alt="image" src="https://github.com/user-attachments/assets/ea5cf574-0700-46ca-80f0-f205ab362544" />
+---
+## 4. 🔵 Implementation
+---
+## 5. 🟣 Testing
+---
     
 ---
 # Imputation table
