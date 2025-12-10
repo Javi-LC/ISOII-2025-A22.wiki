@@ -73,3 +73,4 @@
 
 
 ***
+<img width="412" height="213" alt="imagen" src="https://github.com/user-attachments/assets/d78ad718-11aa-458c-bb0a-a6d4c4340ee2" />
