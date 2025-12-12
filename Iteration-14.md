@@ -113,6 +113,7 @@
 ***
 ## 5. 🟣 Testing
 
+<img width="495" height="381" alt="image" src="https://github.com/user-attachments/assets/d0ce643b-5eba-43f5-a854-d599b7623ab4" />
 
 
 ## Imputation table
