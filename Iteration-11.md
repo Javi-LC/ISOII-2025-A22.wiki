@@ -82,3 +82,12 @@
 <img width="405" height="229" alt="imagen" src="https://github.com/user-attachments/assets/98811b0f-5d35-4f5f-b104-b73c7301e08d" />
 
 ***
+## 5. 🟣 Testing
+> The following tests have been generated:
+* ☁️ Server
+<img width="284" height="181" alt="imagen" src="https://github.com/user-attachments/assets/0a988bab-74b4-48b7-b442-d4ae2be9cfe6" />
+
+* 💻 Client
+<img width="269" height="205" alt="imagen" src="https://github.com/user-attachments/assets/e53f1eca-715c-48f4-bd73-44ae364c7650" />
+
+***
