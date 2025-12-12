@@ -83,20 +83,32 @@
 
 - **Class Diagram**
 
-   - 💻 Client
+  - 💻 Client
 
-      <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/eee0b8b7-3405-4191-b6c9-12d403c31dc4" />
+    <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/eee0b8b7-3405-4191-b6c9-12d403c31dc4" />
 
-   - ☁️ Server
+  - ☁️ Server
 
-      <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/40938b8b-13fa-4b92-a9c0-dc6deefda198" />
+    <img width="1438" height="454" alt="image" src="https://github.com/user-attachments/assets/40938b8b-13fa-4b92-a9c0-dc6deefda198" />
 
-- **Communication Diagram**
+- **Sequence Diagram**
+
+  > Needs to be mentioned the fact that it is gonna be shown how to do it whit Study Groups, but it applies the same case for Reading Clubs
+
+  - 💻 Client
+
+    <img width="956" height="740" alt="image" src="https://github.com/user-attachments/assets/35ba62f3-c241-4e99-a33a-b0a42402a078" />
+
+  - ☁️ Server
+
+    <img width="956" height="740" alt="image" src="https://github.com/user-attachments/assets/2ef4b8cd-bf22-43ea-a071-cc1158b295bf" />
+
 
 ***
 ## 4. 🔵 Implementation
 > Forwarding engineering has been applied to generate the initial source code and the program has been implemented:
 
+<img width="290" height="491" alt="image" src="https://github.com/user-attachments/assets/956c7747-c86a-4d74-9b5a-de6f5acab0ca" />
 
 ***
 ## 5. 🟣 Testing
