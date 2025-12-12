@@ -1,6 +1,6 @@
 # ⚙️ Steps done in `Iteration 13`
 > By **Aitor Rufián Muñoz**
-- The following Functional Requirements were mapped to Use case 2 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-2.1)/e304e6da2bcb6f510102a4251bba422fabe0a550#1-for-students).
+- The following Functional Requirements were mapped to Use case 13 defined in [Iteration 0](https://github.com/Javi-LC/ISOII-2025-A22/wiki/Iteration-0-(v-4.0)/e304e6da2bcb6f510102a4251bba422fabe0a550#1-for-students).
   - **FR.23:** Generate operational reports on the use of hardware and electronic resources.
 
 This use case will be used in both 💻 Client and ☁️ Server Applications.
