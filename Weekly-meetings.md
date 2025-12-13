@@ -270,3 +270,29 @@ Also from the teacher corrections we decided to do a history page ([issue](https
 From now on in the beta versions the components are going to reuse some of the objects or interfaces of the components that we done in the alfa version giving to the project more cooperation between his components
 
 **The next meeting is going to be hold the 10/12/2025 at 17:00**
+
+# Tenth Project Meeting
+
+[WeeklyMeeting-12-10-25.csv](https://github.com/user-attachments/files/24141133/Weekly.meeting.-.Informe.de.asistencia.12-10-25.csv)
+
+**Date:** 10/12/2025
+
+This page documents the decisions made and tasks assigned during the team's tenth meeting.
+
+## Attendees
+
+* Javier López Cabrera
+* Aitor Rufián Muñoz
+* Jesús Alises Rico
+* Rubén Calzado Chacón
+* Gonzalo López Rodríguez
+* Marcos Galán Rodríguez
+
+## Key Points Discussed
+
+### 1. Review progren in the beta version
+
+### 2. Creation of [autoevaluation](https://github.com/Javi-LC/ISOII-2025-A22/wiki/%E2%9C%A8%7C-Autoevaluation) page
+Before the 19/12 all of us have to complete his part in the autoevaluation page ([issue](https://github.com/Javi-LC/ISOII-2025-A22/issues/53))
+
+**The next meeting is going to be hold the 17/12/2025 at 17:00**
