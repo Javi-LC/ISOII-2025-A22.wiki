@@ -89,6 +89,25 @@ This use case will be used in both 💻 Client and ☁️ Server Applications.
 
     <img width="1115" height="623" alt="image" src="https://github.com/user-attachments/assets/bf25c4fb-c694-41a7-b1f0-9b6adef8cb73" />
 
+## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+<img width="395" height="496" alt="image" src="https://github.com/user-attachments/assets/19a66744-3fe6-4671-9678-0338b8d46a46" />
+
+
+### Allocated time
+
+| Date | Start-Time | End-Time | Total Time | Concept | Iterationn |
+|--------------|--------------|--------------|--------------|--------------|--------------|
+| 11/12/25 | 16:00 | 18:00 | 2h | Fast Forwarding | it 7 |
+| 12/12/25 | 15:00 | 22:00 | 7h | Implementation functionalities | it 7 |
+| 13/12/25 | 11:00 | 20:00 | 9h | End implementation | it 7 |
+
+---
+## 5. 🟣 Testing
+<img width="431" height="443" alt="image" src="https://github.com/user-attachments/assets/f61843e7-c049-4396-aae5-aa17fbd3d887" />
+
 ---
 
 # Imputation table
