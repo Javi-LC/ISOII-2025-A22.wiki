@@ -109,12 +109,17 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 ---
 ## 5. 🟣 Testing
+The following tests have been generated:
+
+<img width="299" height="175" alt="image" src="https://github.com/user-attachments/assets/56b49901-8fae-4570-bf98-3e04f8d725a6" />
+<img width="283" height="200" alt="image" src="https://github.com/user-attachments/assets/486383fd-35eb-4500-b87f-f826fcf09646" />
+
 ---
 # Imputation table
 > Here is stated the Imputation Table for this iteration. It will be updated with the progress.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 6 hours | 10 hours | 12 hours | -- hours | -- hours | **28 hours** |
-| 420€ | 500€| 420€ | 0€ | 0€ | **1340€** |
+| 6 hours | 10 hours | 12 hours | 16 hours | 16 hours | **60 hours** |
+| 420€ | 500€| 420€ | 400€ | 120€ | **1860€** |
 
