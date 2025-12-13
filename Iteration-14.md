@@ -121,6 +121,6 @@
 
 | Requirements | Analysis     | Design       | Implementation | Testing      | Total        |
 |--------------|--------------|--------------|--------------  |--------------|--------------|
-|  hours      |  hours     | hours     | hours       | hours     | hours     |
-| €         | €         | €         | €           | €         | €        |
+| 6 hours      | 8 hours     | 12 hours     | 20 hours       | 12 hours     | 12 hours     |
+| 420 €         | 400 €         | 420€         | 500€           | 120 €         | 1860€        |
 
