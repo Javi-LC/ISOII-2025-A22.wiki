@@ -1,1 +1,25 @@
-Blank
+## Javier López Cabrera
+
+
+## Aitor Rufián Muñoz
+
+
+## Jesús Alises Rico
+
+
+## Rubén Calzado Chacón
+
+
+## Sardor Kurbonmurodov
+
+
+## Gonzalo López Rodríguez
+
+For me, this project is nonsense. First of all, it is undoubtedly one of the most time-consuming tasks in the entire degree programme. From meetings that take up more time than just coordinating and figuring out what we're going to do, to having to deal with two thousand types of technologies that we don't even know how to pronounce, to the number of hours you put in to make it look like it's done... I don't know what we would have done if the app had to actually work. 
+
+Added to all these factors is the fact that the professor washes his hands of it, like Pontius Pilate himself, saying, ‘Your design, your decision.’ Yes, it's true that at work they're going to do that and even worse, that this ‘prepares’ you - and I say that with a lot of quotation marks - for real life, that you can do whatever you want, but having more subjects like the Spotify of Distributed Systems or the smart game from Intelligent Systems, it really takes up too much time. I don't think I've learned much more from this project than “SURVIVING”. It was more a case of putting on a brave face and pretending you know what you're doing, so that one day they catch you off guard and give you the repository to sort out with everything you're missing, what's wrong and what to change, rather than anything else. 
+
+In class we spend a lot of time talking about the Closed-World assumption, but it doesn't apply here at all, hhmm... In short, and I'll shut up now because this is getting me down, I didn't like the work at all. It's very time-consuming for how little satisfaction it brings, and the only thing it teaches you is how to be crafty.
+
+## Marcos Galán Rodríguez
+
