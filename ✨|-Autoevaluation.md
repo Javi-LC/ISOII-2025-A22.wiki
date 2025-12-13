@@ -1,5 +1,10 @@
 ## Javier López Cabrera
 
+Being totally honest, this project was annoying, but not the most annoying one of the degree. At the start, it was very confusing, and I have to thank Aitor for helping me in the beginning. I'm lucky to have such a good group that did their best.
+
+I have learned that these types of projects depend a lot on good leadership and team collaboration. I hope the bosses out there listen to the leaders and fire the lazy employees. Although it wasn't that bad, it's a good feeling when things are well planned and go as expected. I wonder how AI is going to change this type of software development technique.
+
+To finish, the project was okay. I understand that the changing of rules, the absence of help sometimes, etc., was to simulate a very annoying client. I think our project deserves a 7, or at least a 6; it wasn't perfect.
 
 ## Aitor Rufián Muñoz
 
