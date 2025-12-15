@@ -17,6 +17,11 @@ To finish, the project was okay. I understand that the changing of rules, the ab
 
 ## Sardor Kurbonmurodov
 
+I'll be honest, the project wasn't very easy for me personally, so to speak, since this is my first project in these 3 years of my bachelor's degree, and that's why I'm doing such a project. And in general, how can I say it's not similar to the field where I work, the field of marketing, but thanks to my group, every member of my group, Javier, Aitor, Jesús, Rubén, Gonzalo, and Marcos, they really helped me understand everything that I didn't understand.
+
+During the project, I realized that doing it alone is not always easy and not always successful. You will always need colleagues who can always help if you have problems. There are many qualities of teamwork. Working, let's say, on a large project, which in the future will greatly help us work in the same field on the same projects as hard as we tried.
+
+Finally, I can say that the project was good. Personally, I learned a lot about how to use different services and I really hope that you will like our project and at least score 7 points out of 10.
 
 ## Gonzalo López Rodríguez
 
