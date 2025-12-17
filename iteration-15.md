@@ -44,17 +44,84 @@
         2. Receives and displays the report or data visualization.
 ---
 ## 2. 🟡 Analysis
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Class Diagram**
+
+  - ☁️ Server
+
+    <img width="661" height="289" alt="image" src="https://github.com/user-attachments/assets/7c7c92fc-86cb-424d-8633-e07c9a26b00e" />
+  - 💻 Client
+
+    <img width="729" height="280" alt="image" src="https://github.com/user-attachments/assets/193e9968-72b1-4d8f-b8c7-4ef0f32d232e" />
+
+- **Dynamic View Communication Diagram**
+
+  - ☁️ Server
+
+    <img width="901" height="193" alt="image" src="https://github.com/user-attachments/assets/d5ce876e-10de-4ce1-867d-9da9b89cc6b5" />
+
+  - 💻 Client
+
+    <img width="846" height="230" alt="image" src="https://github.com/user-attachments/assets/ff6d2212-391a-4811-bb4d-401e4db82a82" />
 ---
 ## 3. 🟢 Design
+> This phase includes the development of the following task on our visual paradigm file.
+
+- **Static View Design Class Diagram**
+
+  - ☁️ Server
+
+    <img width="1287" height="497" alt="image" src="https://github.com/user-attachments/assets/d369f79c-9374-4185-b612-64cd7929168a" />
+
+  - 💻 Client
+
+    <img width="1257" height="562" alt="image" src="https://github.com/user-attachments/assets/26479e5d-6f09-491c-985e-b4e88bbf14e1" />
+
+- **Dynamic View Sequence Diagram**
+
+  - ☁️ Server
+
+    <img width="845" height="442" alt="image" src="https://github.com/user-attachments/assets/7685adc4-9a4d-40e0-b17f-1fe704852f7c" />
+
+  - 💻 Client
+
+    <img width="1006" height="645" alt="image" src="https://github.com/user-attachments/assets/8aebb89d-dd59-4fae-b78e-b087435c1246" />
 ---
 ## 4. 🔵 Implementation
+
+Forwarding engineering has been applied to generate the initial source code and the programme has been implemented:
+
+- ☁️ Server
+  
+  <img width="340" height="483" alt="image" src="https://github.com/user-attachments/assets/2c54451d-5f04-4737-a370-2429a94a6e37" />
+
+- 💻 Client
+
+  <img width="330" height="483" alt="image" src="https://github.com/user-attachments/assets/0a64ed41-0f57-4b98-90be-579f349467aa" />
+
 ---
 ## 5. 🟣 Testing
----
+
+The following tests have been generated:
+
+- ☁️ Server
+
+  
+  <img width="331" height="562" alt="image" src="https://github.com/user-attachments/assets/09fd801e-2e17-4c09-941e-365cacef6c5e" />
+
+
+- 💻 Client
+
+  
+  <img width="341" height="405" alt="image" src="https://github.com/user-attachments/assets/766145d1-c4e2-4421-a6fd-60ffc552d1bd" />
+
+
+
 # Imputation table
-> Here is stated the Imputation Table for this iteration. It will be updated with the progress.
+> Here is stated the Imputation Table for this iteration. It will be updated with the progress of the component.
 
 | Requirements | Analysis | Design | Implementation | Testing | **Total** |
 |--------------|--------------|--------------|--------------|--------------|--------------|
-| 4 hours | -- hours | -- hours | -- hours | -- hours | **4 hours** |
-| 240€ | 0€| 0€ | 0€ | 0€ | **240€** |
+| 5 hours | 10 hours | 10 hours | 20 hours | 16 hours | **61hours** |
+| 350€ | 460€ | 460€ | 500€ | 160€ | **2060€** |
