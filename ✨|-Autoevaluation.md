@@ -8,6 +8,9 @@ To finish, the project was okay. I understand that the changing of rules, the ab
 
 ## Aitor Rufián Muñoz
 
+I think I've spent more hours on this project than on all my other subjects combined so far this semester.
+This project has been the hardest thing you could ask a human being to do; I wouldn't wish it on my worst enemies. The fact that the initial plan had to be changed several times when the project was already well underway was a very hard blow, as was finding out that we had been doing it wrong from the start with only a week to go before the final deadline and having to reorganize many parts of the project as well as teach all the group members what had to be done and how to do it in order to be in sync.
+But the worst part of all was organizing such a large group, as I had never worked on a project with so many people before. The fact that some of the members did not deliver their part on time or incompletely and the rest of us had to take on the burden and fail to meet the deadlines and schedule was the most frustrating part of the project.
 
 ## Jesús Alises Rico
 
