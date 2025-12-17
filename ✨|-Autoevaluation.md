@@ -14,6 +14,11 @@ But the worst part of all was organizing such a large group, as I had never work
 
 ## Jesús Alises Rico
 
+From my point of view, this project has been a bittersweet experience. While I understand that the intention is to simulate a professional environment, I do not believe this is the best way to evaluate work done for a university subject. It attempts to create an equivalence with what is done in a company, but the reality (at least in my opinion) is that being at work has nothing to do with being a student managing multiple courses and deadlines at once.
+
+Despite this, the project has shown me the importance of internal organization. I especially want to thank Javier and Aitor for being on top of all of us; thanks to his persistence, the group gave its absolute best. In such large groups, coordination is vital to avoid sinking when faced with the constant changes.
+
+To conclude, I believe the effort put in and the final result demonstrate a serious commitment to the course. Despite the frustrations of the process, we managed to pull off a complex workflow and overcome the challenges of the course.
 
 ## Rubén Calzado Chacón
 
