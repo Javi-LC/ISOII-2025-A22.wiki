@@ -22,6 +22,13 @@ To conclude, I believe the effort put in and the final result demonstrate a seri
 
 ## Rubén Calzado Chacón
 
+From my experience in this project, i feel that it was very time consuming and very hard to get into it, for me at first it was very difficult to know what to do. Trying to simulate the conditions of a job position was quite interesting but very difficult to manage taking into account all others subjects.
+
+Team collaboration in this was essential, so it was the communication with the team. The weekly meetings for me were very important to assist, as we have to work taking into account all members and following the instructions of the Javier and Aitor.
+
+The worst part and the one I hated the most were the times we need to reestructuring the project. After all the work you have done, being told in a class that you are not going in the correct direction and having to change all things you feel like the effort you put into it was useless and a waste of time.
+
+After all the project went well, also the team was excellent, the fluent communication and help between us was a thing, so if I can I want to thank to all my colleges for all the work and effort that they put to this project.
 
 ## Sardor Kurbonmurodov
 
