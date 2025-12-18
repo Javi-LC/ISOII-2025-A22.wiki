@@ -48,3 +48,10 @@ In class we spend a lot of time talking about the Closed-World assumption, but i
 
 ## Marcos Galán Rodríguez
 
+To be honest, this project was really hard and took up a huge amount of time, and for a person like me that I am a very disorganized person, the truth is that it has been hard to do. For me personally, I felt lost almost the entire time. It seemed like a constant cycle: just as I finally learned how to do one thing, I had to jump into a new task that I didn't understand yet.
+
+It often felt more like we were just trying to "survive" the deadlines rather than actually learning calmly. The hardest part was definitely that confusion and how the plans kept changing while we were working.
+
+However, this experience taught us a lot about teamwork. In a group this big, if you don't organize well, you fail. I really appreciate the effort of the group leaders; without them pushing us and organizing everything, I definitely would have stayed lost.
+
+In the end, even though it was stressful and the work in general was annoying, we managed to fix the problems and finish the work. Considering all the hours we spent and the difficulties we overcame, I think we all did a good job.
