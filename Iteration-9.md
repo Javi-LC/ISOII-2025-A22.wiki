@@ -79,15 +79,14 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
 ## 3. 🟢 Design
 
-> Interfaces created: `LoanService`, `ReservationService`  
-> Client UI integrates with service layer using MVC design  
-> Server follows layered architecture using DAO + Service patterns
+> Server responsibility: Validation, business logic, domain rules, persistence. 
+> Client responsibility: UI interaction, request preparation, sending requests, rendering results.
 
 - **Static View Design Class Diagram**
 
   - ☁️ Server
 
-
+<img width="1041" height="660" alt="Снимок экрана 2025-12-19 в 12 57 13" src="https://github.com/user-attachments/assets/ab78b490-d4f6-4ff2-8464-cf0c813e5d33" />
 
   - 💻 Client
 
