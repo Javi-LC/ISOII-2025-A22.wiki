@@ -91,3 +91,10 @@
 <img width="269" height="205" alt="imagen" src="https://github.com/user-attachments/assets/e53f1eca-715c-48f4-bd73-44ae364c7650" />
 
 ***
+## Imputation table
+> Here is stated the Imputation Table for this iteration. It will be updated with the progress.
+
+| Requirements | Analysis     | Design       | Implementation | Testing      | Total        |
+|--------------|--------------|--------------|--------------  |--------------|--------------|
+| 4 hours      | 10 hours     | 14 hours     | 20 hours       | 16 hours     | 28 hours     |
+| 280€         | 500€         | 490€         | 500€           | 160€         | 1930€        |
