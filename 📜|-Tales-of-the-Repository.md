@@ -2,8 +2,6 @@ Welcome to the History of the project, enjoy!
 
 ---
 
-## 🚀 Inception Phase
-
 ### 🗓️ 15/10/2025 - 16/10/2025
 **📌 Key Points:**
 * **Repo Setup:** Creation of the Home page.
@@ -43,10 +41,6 @@ Welcome to the History of the project, enjoy!
 **⚠️ Issues & Adjustments:**
 * **Structural Complexity:** Because of the high number of iterations initially planned, we identified a bottleneck. We decided to map N Functional Requirements (FR) to 1 Use Case (UC) to represent this change and streamline the workflow.
 
----
-
-## 🛠️ Development & Alpha Preparation
-
 ### 🗓️ 10/11/2025 - 12/11/2025
 **📌 Key Points:**
 * **Branch Design:** First version of branch design implemented (10/11).
@@ -72,10 +66,6 @@ Welcome to the History of the project, enjoy!
     * **Theoretical Work:** Discussed the second theoretical exercise and the [Testing Repository](https://github.com/Aitor42/ISO2-2025-GrupoA2.2-Testing.git).
     > ⚠️ **NOTICE** - That repository is no longer in use, since we corrected the fact that it's needed 3 separated repositories for the exercises.
     * **Branching Decision:** Decided to maintain the current design to avoid delays, ensuring the Alpha release remains on 21/11.
-
----
-
-## ✨ Elaboration Phase
 
 ### 🗓️ 26/11/2025
 **📌 Key Points:**
