@@ -90,17 +90,17 @@ These features are implemented on both the **Client Application** 💻 and **Ser
 
   - 💻 Client
 
-
+<img width="1111" height="222" alt="Снимок экрана 2025-12-19 в 18 43 50" src="https://github.com/user-attachments/assets/734bbdd0-d684-4110-9287-e681eebcf3cc" />
 
 - **Dynamic View Sequence Diagram**
 
   - ☁️ Server
 
-
+<img width="1149" height="520" alt="Снимок экрана 2025-12-19 в 20 06 56" src="https://github.com/user-attachments/assets/1074af45-9cb4-4e7d-9f91-efecc9488472" />
 
   - 💻 Client
 
-
+<img width="1216" height="419" alt="Снимок экрана 2025-12-19 в 20 27 16" src="https://github.com/user-attachments/assets/a74ef3f5-5b4c-490b-abf6-ef287a4afdcb" />
 
 ---
 
@@ -138,7 +138,7 @@ The following tests have been generated:
 |------------------|--------|-----------|
 | Requirements     | 4 hrs  | € 280     |
 | Analysis         | 8 hrs  | € 560     |
-| Design           |  hrs | €      |
+| Design           | 12 hrs | € 420     |
 | Implementation   |  hrs | €      |
 | Testing          |  hrs | €      |
 | **Total So Far** | **12** hrs | **€840** |
