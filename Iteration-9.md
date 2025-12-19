@@ -138,4 +138,4 @@ The following tests have been generated:
 | Design           | 12 hrs | € 420     |
 | Implementation   | 16 hrs | € 400     |
 | Testing          | 16 hrs | € 112     |
-| **Total So Far** | **57** hrs | **€ 1612** |
+| **Total So Far** | **56** hrs | **€ 1612** |
