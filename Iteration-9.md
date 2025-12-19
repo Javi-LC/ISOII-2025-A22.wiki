@@ -110,11 +110,11 @@ Forwarding engineering has been applied to generate the initial source code and 
 
 - ☁️ Server
   
-
+<img width="307" height="243" alt="Снимок экрана 2025-12-19 в 21 01 55" src="https://github.com/user-attachments/assets/1d3a539c-be0c-432b-b39f-09690b70fc18" />
 
 - 💻 Client
 
-
+<img width="304" height="245" alt="Снимок экрана 2025-12-19 в 21 02 52" src="https://github.com/user-attachments/assets/7c028789-513a-499e-a7d1-7ff131ecadfd" />
 
 ---
 
@@ -139,6 +139,6 @@ The following tests have been generated:
 | Requirements     | 4 hrs  | € 280     |
 | Analysis         | 8 hrs  | € 560     |
 | Design           | 12 hrs | € 420     |
-| Implementation   |  hrs | €      |
+| Implementation   | 16 hrs | € 400     |
 | Testing          |  hrs | €      |
 | **Total So Far** | **12** hrs | **€840** |
