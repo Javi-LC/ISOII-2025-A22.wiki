@@ -123,12 +123,9 @@ Forwarding engineering has been applied to generate the initial source code and 
 The following tests have been generated:
 
 - ☁️ Server
-
-
-
 - 💻 Client
 
-
+<img width="274" height="290" alt="Снимок экрана 2025-12-19 в 21 15 33" src="https://github.com/user-attachments/assets/54310be4-ccba-482a-a080-d6ccafae6de9" />
 
 ---
 
@@ -137,8 +134,8 @@ The following tests have been generated:
 | Phase            | Hours  | Cost (€)  |
 |------------------|--------|-----------|
 | Requirements     | 4 hrs  | € 280     |
-| Analysis         | 8 hrs  | € 560     |
+| Analysis         | 8 hrs  | € 400     |
 | Design           | 12 hrs | € 420     |
 | Implementation   | 16 hrs | € 400     |
-| Testing          |  hrs | €      |
-| **Total So Far** | **12** hrs | **€840** |
+| Testing          | 16 hrs | € 112     |
+| **Total So Far** | **57** hrs | **€ 1612** |
