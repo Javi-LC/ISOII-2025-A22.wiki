@@ -2,6 +2,7 @@
 
 Based on our experience surviving this project, here are our main recommendations for future students:
 
+* **Define a Gantt Diagram and follow it:** Very important to show the hours of work for every week per component.
 * **Define roles and leadership early:** Having clear leaders (like project managers) is crucial. Don't try to make every decision democratically or you will waste too much time discussing instead of working.
 * **Expect changes:** Do not assume the initial requirements are final. Design your project to be flexible, because the "client" (the professors) will change the rules mid-project.
 * **Communication is key:** Weekly meetings are mandatory, not optional. If you get stuck, ask for help immediately instead of waiting until the deadline.
