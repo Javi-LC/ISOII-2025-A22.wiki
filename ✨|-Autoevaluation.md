@@ -23,9 +23,11 @@ To finish, the project was okay. I understand that the changing of rules, the ab
 
 ## Aitor Rufián Muñoz
 
-I think I've spent more hours on this project than on all my other subjects combined so far this semester.
-This project has been the hardest thing you could ask a human being to do; I wouldn't wish it on my worst enemies. The fact that the initial plan had to be changed several times when the project was already well underway was a very hard blow, as was finding out that we had been doing it wrong from the start with only a week to go before the final deadline and having to reorganize many parts of the project as well as teach all the group members what had to be done and how to do it in order to be in sync.
-But the worst part of all was organizing such a large group, as I had never worked on a project with so many people before. The fact that some of the members did not deliver their part on time or incompletely and the rest of us had to take on the burden and fail to meet the deadlines and schedule was the most frustrating part of the project. **Given the immense amount of hours invested and the management of the group crisis, I think I deserve an 8.**
+Throughout this semester, I have dedicated a highly significant amount of time and effort to this project, making it my primary focus. The development process presented several complex challenges, notably the need to adapt our initial plan multiple times as the project progressed. A critical moment occurred just a week before the final deadline when we realized our approach needed a major restructuring. I took the initiative to reorganize various parts of the project and worked closely with the rest of the team to explain the new requirements, ensuring everyone was in sync to meet the objective.
+
+Working with a large group of 7 people was a demanding but valuable experience in project management. In instances where some tasks were delayed or left incomplete by other members, I stepped up to take on additional responsibilities and workload to mitigate those delays and keep the project on schedule.
+
+Given the ability to adapt to late-stage changes and the effort put into the project, I believe an 8 is a fair and accurate grade for the project.
 
 ## Jesús Alises Rico
 
